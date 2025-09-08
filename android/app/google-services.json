@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "484703574405",
+    "project_id": "mxe-labs",
+    "storage_bucket": "mxe-labs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:484703574405:android:dcf03ee192f23df3dc4cec",
+        "android_client_info": {
+          "package_name": "com.example.mxe_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "935114362356-o8tk5ebt1rn9ol00pn5tn156tn6bv341.apps.googleusercontent.com",
+          "client_type": 3
+        },
+        {
+          "client_id": "935114362356-o8tk5ebt1rn9ol00pn5tn156tn6bv341.apps.googleusercontent.com",
+          "client_type": 1
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfNd4lE9cJfFSuHvRF7HrExYzN-wGTQRo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>935114362356-6ov2971ei0ukb8lcca29a96egdtdgr9o.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.935114362356-6ov2971ei0ukb8lcca29a96egdtdgr9o</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>935114362356-ib577fb7840bmivcnkbs94ep11fn2ls4.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyCbxIXzaOgi8TLkCsIjnrTh_3NUBgDgyKU</string>
+	<key>GCM_SENDER_ID</key>
+	<string>935114362356</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.sam.mxeMobile</string>
+	<key>PROJECT_ID</key>
+	<string>mxe-lab</string>
+	<key>STORAGE_BUCKET</key>
+	<string>mxe-lab.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:935114362356:ios:210d87e24284352ffb3da1</string>
+</dict>
+</plist>

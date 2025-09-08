@@ -1,0 +1,375 @@
+Analyzing mxe-back-file...                                      
+
+warning • The include file 'package:flutter_lints/flutter.yaml' in '/Users/macbook/mxe-back-file/analysis_options.yaml' can't be found when analyzing '/Users/macbook/mxe-back-file' • analysis_options.yaml:10:10 • include_file_not_found
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/base.ui.dart:500:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/base.ui.dart:522:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/constant/palette.dart:20:31 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/constant/palette.dart:21:32 • deprecated_member_use
+warning • A value for optional parameter 'hasSupport' isn't ever given • lib/core/enum/fundtype-enum.dart:98:12 • unused_element_parameter
+warning • A value for optional parameter 'supportIcon' isn't ever given • lib/core/enum/fundtype-enum.dart:99:12 • unused_element_parameter
+warning • Unused import: 'package:mxe_mobile/routes/routes.dart' • lib/core/model/request/bills-request.dart:1:8 • unused_import
+warning • The value of the field '_maxMemoryMB' isn't used • lib/core/services/app-cache.dart:458:20 • unused_field
+warning • The value of the local variable 'storedUserId' isn't used • lib/core/services/auth-repository.dart:148:13 • unused_local_variable
+warning • The value of the local variable 'tokenPreview' isn't used • lib/core/services/auth-repository.dart:184:13 • unused_local_variable
+warning • The value of the field '_authRepository' isn't used • lib/core/services/biometric-auth-controller.dart:15:34 • unused_field
+warning • Unused import: 'package:mxe_mobile/locator.dart' • lib/core/services/crypto-repo.dart:3:8 • unused_import
+   info • The import of 'package:flutter/cupertino.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' • lib/core/services/encryption-service.dart:136:8 • unnecessary_import
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/firebase-service.dart:765:19 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/firebase-service.dart:768:67 • invalid_null_aware_operator
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:37:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:115:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:139:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:173:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:199:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:217:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:235:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:259:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:299:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:317:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:377:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:395:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:413:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:430:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/auth.api.dart:475:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/base-api.dart:114:17 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:30:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:45:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:61:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:77:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:92:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:115:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:132:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:149:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:172:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/beneficiary-api.dart:188:10 • deprecated_member_use
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/web-services/bill-services.dart:113:33 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/web-services/bill-services.dart:179:33 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/web-services/bill-services.dart:235:33 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/web-services/bill-services.dart:304:40 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/core/services/web-services/bill-services.dart:347:40 • invalid_null_aware_operator
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:57:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:106:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:158:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:208:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:248:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:268:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:291:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:311:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:328:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:345:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:362:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:380:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:397:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:416:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:432:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:449:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:467:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:495:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/bills-services.dart:541:10 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/core/services/auth-repository.dart' • lib/core/services/web-services/crypto-api-file.dart:6:8 • unused_import
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:32:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:70:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:154:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:245:32 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:365:16 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:539:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/crypto-api-file.dart:675:10 • deprecated_member_use
+warning • The left operand can't be null, so the right operand is never executed • lib/core/services/web-services/nertwork_config.dart:7:54 • dead_null_aware_expression
+warning • Unused import: 'package:mxe_mobile/core/enum/eSchedule.dart' • lib/core/services/web-services/transactions-api-service.dart:8:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/model/card-response.dart' • lib/core/services/web-services/transactions-api-service.dart:11:8 • unused_import
+warning • The value of the field '_fcm' isn't used • lib/core/services/web-services/transactions-api-service.dart:33:27 • unused_field
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:86:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:108:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:126:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:143:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:161:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:192:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:221:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:251:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:277:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:294:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:313:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:334:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:365:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:382:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:399:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:420:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:452:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:482:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:510:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:644:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:665:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:698:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:728:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:765:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:793:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transactions-api-service.dart:828:10 • deprecated_member_use
+warning • The value of the field '_fcm' isn't used • lib/core/services/web-services/transfer-api-service.dart:20:27 • unused_field
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transfer-api-service.dart:54:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transfer-api-service.dart:95:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transfer-api-service.dart:126:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transfer-api-service.dart:167:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/transfer-api-service.dart:189:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/upload-api.dart:74:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/upload-api.dart:95:28 • deprecated_member_use
+warning • The left operand can't be null, so the right operand is never executed • lib/core/services/web-services/upload-api.dart:140:46 • dead_null_aware_expression
+warning • The value of the local variable 'user' isn't used • lib/core/services/web-services/user-api-service.dart:58:14 • unused_local_variable
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:104:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:140:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:185:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:201:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:219:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:249:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:297:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:384:10 • deprecated_member_use
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/core/services/web-services/user-api-service.dart:401:10 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/core/styles/color-styles.dart:10:51 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/routes/routes.dart' • lib/examples/biometric-integration-examples.dart:6:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/crypto/intro/crypto-onboarding.vm.dart' • lib/locator.dart:42:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/services/firebase-notification.dart' • lib/main.dart:10:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/services/storage-service.dart' • lib/main.dart:13:8 • unused_import
+   info • The import of 'package:mxe_mobile/core/services/firebase-service.dart' is unnecessary because all of the used elements are also provided by the import of 'package:mxe_mobile/core/services/firebase-service.dart' • lib/main.dart:23:8 • unnecessary_import
+warning • Unused import: 'package:mxe_mobile/ui/crypto/home/manage-wallet.dart' • lib/routes/router.dart:37:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/crypto/home/wallet/view-wallet.dart' • lib/routes/router.dart:38:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/crypto/intro/crypto-onboarding.dart' • lib/routes/router.dart:43:8 • unused_import
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/auth/create-pin/confirm-pin.ui.dart:54:36 • unnecessary_null_comparison
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/auth/create-pin/create-pin.dart:54:36 • unnecessary_null_comparison
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/auth/login/login.ui.dart:70:53 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/auth/login/login.ui.dart:89:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/auth/login/login.ui.dart:93:61 • deprecated_member_use
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/ui/auth/login/login.ui.dart:131:45 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/auth/login/login.ui.dart:149:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/auth/login/login.ui.dart:153:61 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/core/services/firebase-social-service.dart' • lib/ui/auth/login/login.vm.dart:618:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/services/AppSessionManager.dart' • lib/ui/auth/login/old-user/welcome-back.dart:6:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/locator.dart' • lib/ui/auth/login/old-user/welcome-back.dart:9:8 • unused_import
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/auth/login/old-user/welcome-back.dart:115:36 • unnecessary_null_comparison
+warning • Unused import: 'package:mxe_mobile/core/services/firebase-social-service.dart' • lib/ui/auth/signup/signup.vm.dart:7:8 • unused_import
+warning • The value of the field '_confirmPassword' isn't used • lib/ui/auth/signup/signup.vm.dart:50:11 • unused_field
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/auth/signup/singup-details.ui.dart:171:40 • unnecessary_null_comparison
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/auth/signup/singup-details.ui.dart:281:40 • unnecessary_null_comparison
+warning • Unused import: 'package:mxe_mobile/utils/otp_timer_utils.dart' • lib/ui/auth/verify-otp/verify-otp.ui.dart:11:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/services/storage-service.dart' • lib/ui/auth/verify-otp/verify-otp.vm.dart:96:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/auth/signup/singup-details.ui.dart' • lib/ui/auth/verify-otp/verify-otp.vm.dart:100:8 • unused_import
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: BeneficiaryTile.b, BeneficiaryTile.c • lib/ui/beneficiary/transfer-beneficiary.dart:129:7 • must_be_immutable
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/airtime/airtime.ui.dart:79:53 • invalid_null_aware_operator
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.ui.dart:90:56 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.ui.dart:91:56 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.ui.dart:92:70 • dead_null_aware_expression
+warning • Unused import: 'package:mxe_mobile/core/services/firebase-service.dart' • lib/ui/bills/airtime/airtime.vm.dart:339:8 • unused_import
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/airtime/airtime.vm.dart:428:33 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/airtime/airtime.vm.dart:435:41 • invalid_null_aware_operator
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.vm.dart:441:40 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.vm.dart:442:40 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.vm.dart:443:54 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/airtime/airtime.vm.dart:495:30 • dead_null_aware_expression
+warning • The value of the local variable 'success' isn't used • lib/ui/bills/airtime/review-airtime.ui.dart:209:36 • unused_local_variable
+warning • Unused import: 'package:mxe_mobile/core/enum/fundtype-enum.dart' • lib/ui/bills/bills-beneficiaries/bills-beneficiaries.ui.dart:8:8 • unused_import
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: BeneficiaryTile.b, BeneficiaryTile.c • lib/ui/bills/bills-beneficiaries/bills-beneficiaries.ui.dart:175:7 • must_be_immutable
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/bills-beneficiaries/bills-beneficiaries.vm.dart:41:72 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/bills-beneficiaries/bills-beneficiaries.vm.dart:60:47 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/bills-beneficiaries/bills-beneficiaries.vm.dart:71:38 • dead_null_aware_expression
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/cable/cable.ui.dart:70:53 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/cable/cable.ui.dart:108:57 • invalid_null_aware_operator
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/cable/cable.ui.dart:127:63 • dead_null_aware_expression
+warning • Unnecessary cast • lib/ui/bills/cable/cable.ui.dart:256:61 • unnecessary_cast
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/cable/cable.vm.dart:989:43 • dead_null_aware_expression
+warning • The operand can't be 'null', so the condition is always 'false' • lib/ui/bills/cable/cable.vm.dart:1087:40 • unnecessary_null_comparison
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/bills/cable/cable.vm.dart:1088:39 • unnecessary_non_null_assertion
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/bills/cable/cable.vm.dart:1094:49 • unnecessary_non_null_assertion
+warning • Unused import: 'package:flutter_svg/flutter_svg.dart' • lib/ui/bills/cable/review-cable.ui.dart:318:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/routes/routes.dart' • lib/ui/bills/cable/review-cable.ui.dart:323:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/widgets/transaction-success/transaction-success-widget.dart' • lib/ui/bills/cable/review-cable.ui.dart:331:8 • unused_import
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/cable/review-cable.ui.dart:379:45 • invalid_null_aware_operator
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/cable/review-cable.ui.dart:412:43 • invalid_null_aware_operator
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectCableVariationBottomSheet.onTap, SelectCableVariationBottomSheet.old • lib/ui/bills/cable/select-denomination-bottomsheet.dart:10:7 • must_be_immutable
+warning • Unused import: 'package:mxe_mobile/ui/bills/bills-beneficiaries/bills-beneficiaries.ui.dart' • lib/ui/bills/data/data.ui.dart:13:8 • unused_import
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/bills/data/data.ui.dart:97:55 • invalid_null_aware_operator
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/data/data.vm.dart:71:42 • dead_null_aware_expression
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/bills/data/data.vm.dart:283:49 • unnecessary_non_null_assertion
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/bills/data/review-data.ui.dart:169:27 • unnecessary_non_null_assertion
+warning • The operand can't be 'null', so the condition is always 'false' • lib/ui/bills/data/select-denomination-bottomsheet.dart:48:27 • unnecessary_null_comparison
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/data/select-denomination-bottomsheet.dart:113:41 • dead_null_aware_expression
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/bills/electricity/electricity.ui.dart:666:84 • unnecessary_non_null_assertion
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/bills/electricity/electricity.vm.dart:2133:70 • unnecessary_null_comparison
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/bills/electricity/electricity.vm.dart:2275:30 • dead_null_aware_expression
+warning • Unused import: 'package:mxe_mobile/routes/routes.dart' • lib/ui/bills/electricity/review-electricity.ui.dart:208:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/widgets/transaction-success/transaction-success-widget.dart' • lib/ui/bills/electricity/review-electricity.ui.dart:216:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/bills/electricity/review-electricity.ui.dart:343:39 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectScheduleBottomSheet.onTap, SelectScheduleBottomSheet.old, SelectScheduleBottomSheet.title • lib/ui/bills/electricity/schedule-payment-type.dart:12:7 • must_be_immutable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/bills/electricity/select-provider-bottomsheet.dart:863:39 • deprecated_member_use
+warning • The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used • lib/ui/cards/card.ui.dart:54:35 • invalid_null_aware_operator
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/ui/cards/card.ui.dart:226:7 • deprecated_member_use
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/ui/cards/card.ui.dart:238:49 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/cards/card.ui.dart:238:62 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/cards/card.ui.dart:679:30 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use component accessors like .r or .g, or toARGB32 for an explicit conversion • lib/ui/cards/card.vm.dart:116:36 • deprecated_member_use
+warning • The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used • lib/ui/cards/card.vm.dart:278:57 • invalid_null_aware_operator
+warning • The receiver can't be 'null' because of short-circuiting, so the null-aware operator '?.' can't be used • lib/ui/cards/card.vm.dart:416:52 • invalid_null_aware_operator
+warning • Unused import: 'package:mxe_mobile/core/enum/fundtype-enum.dart' • lib/ui/cards/create-card/create-card.ui.dart:8:8 • unused_import
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/ui/cards/create-card/create-card.ui.dart:59:31 • deprecated_member_use
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/ui/cards/create-card/create-card.ui.dart:64:33 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/cards/create-card/create-card.ui.dart:64:46 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/core/enum/fundtype-enum.dart' • lib/ui/cards/topup.ui.dart:7:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/enum/fundtype-enum.dart' • lib/ui/cards/withdraw.ui.dart:8:8 • unused_import
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/crypto/Transactions/crypto-transactions/crypto-transactions.ui.dart:104:43 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/crypto/Transactions/crypto-transactions/crypto-transactions.ui.dart:106:56 • deprecated_member_use
+warning • This default clause is covered by the previous cases • lib/ui/crypto/Transactions/swap-transactions/swap-transactions.ui.dart:122:7 • unreachable_switch_default
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: WordTriviaTiles.word • lib/ui/crypto/home/backup/backup.ui.dart:276:7 • must_be_immutable
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/crypto/home/home-tab.ui.dart:551:39 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/crypto/home/home-tab.ui.dart:553:52 • deprecated_member_use
+warning • Unused import: 'package:flutter/cupertino.dart' • lib/ui/crypto/home/home.vm.dart:1:8 • unused_import
+warning • Unused import: 'package:flutter/material.dart' • lib/ui/crypto/home/home.vm.dart:2:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/crypto/home/wallet/wallet.ui.dart:298:59 • deprecated_member_use
+warning • The declaration '_onCryptoSelected' isn't referenced • lib/ui/crypto/home/wallet/wallet.ui.dart:463:8 • unused_element
+warning • The declaration '_updateNairaEquivalent' isn't referenced • lib/ui/crypto/home/wallet/wallet.ui.dart:518:8 • unused_element
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/crypto/home/wallet/widgets/complete_screen.dart:32:39 • deprecated_member_use
+warning • Unused import: 'dart:convert' • lib/ui/crypto/home/wallet/widgets/swap_flow_vm.dart:2:8 • unused_import
+warning • This default clause is covered by the previous cases • lib/ui/crypto/home/wallet/widgets/swap_flow_vm.dart:73:7 • unreachable_switch_default
+warning • The value of the local variable 'currencyPair' isn't used • lib/ui/crypto/home/wallet/widgets/swap_flow_vm.dart:103:13 • unused_local_variable
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/crypto/home/wallet/widgets/swap_flow_vm.dart:120:20 • invalid_null_aware_operator
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/crypto/home/wallet/widgets/swap_flow_vm.dart:120:45 • unnecessary_non_null_assertion
+warning • The operand can't be 'null', so the condition is always 'true' • lib/ui/crypto/home/wallet/widgets/withdraw_asset.dart:231:54 • unnecessary_null_comparison
+warning • Unused import: 'package:mxe_mobile/base.ui.dart' • lib/ui/crypto/intro/crypto-onboarding.dart:579:8 • unused_import
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/crypto/notifications/crypto-notifications.io.dart:278:29 • dead_null_aware_expression
+warning • Unused import: 'package:mxe_mobile/ui/crypto/home/wallet/wallet.vm.dart' • lib/ui/crypto/trade/crypto-trade/crypto-trade.ui.dart:498:8 • unused_import
+warning • This default clause is covered by the previous cases • lib/ui/crypto/trade/crypto-trade/crypto-trade.ui.dart:640:7 • unreachable_switch_default
+warning • Unused import: 'package:mxe_mobile/ui/crypto/trade/crypto-trade/crypto-trade.ui.dart' • lib/ui/crypto/trade/currency/about-currency.dart:6:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/widgets/header-widget.dart' • lib/ui/crypto/trade/currency/about-currency.dart:10:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/crypto/home/wallet/wallet.vm.dart' • lib/ui/crypto/trade/trade-tab-ui.dart:14:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/utils/keyboard-utils.dart' • lib/ui/crypto/trade/trade-tab-ui.dart:16:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/crypto/trade/trade-tab-ui.dart:234:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/crypto/trade/trade-tab-ui.dart:293:33 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/ui/profile/profile.ui.dart' • lib/ui/home/bottom_nav_page.dart:11:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/ui/support/support.ui.dart' • lib/ui/home/bottom_nav_page.dart:12:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/utils/string-extensions.dart' • lib/ui/home/deposit/add-card/add-card.ui.dart:11:8 • unused_import
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectCurrencyBottomSheet.onTap, SelectCurrencyBottomSheet.old • lib/ui/home/deposit/add-card/select-card-bottomsheet.dart:13:7 • must_be_immutable
+   info • The import of 'package:flutter/rendering.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/material.dart' • lib/ui/home/deposit/add-card/share-bottomsheet.dart:631:8 • unnecessary_import
+   info • 'Share' is deprecated and shouldn't be used. Use SharePlus instead • lib/ui/home/deposit/add-card/share-bottomsheet.dart:733:13 • deprecated_member_use
+   info • 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead • lib/ui/home/deposit/add-card/share-bottomsheet.dart:733:19 • deprecated_member_use
+   info • 'Share' is deprecated and shouldn't be used. Use SharePlus instead • lib/ui/home/deposit/add-card/share-bottomsheet.dart:856:13 • deprecated_member_use
+   info • 'shareXFiles' is deprecated and shouldn't be used. Use SharePlus.instance.share() instead • lib/ui/home/deposit/add-card/share-bottomsheet.dart:856:19 • deprecated_member_use
+warning • The value of the local variable 'detailsRect' isn't used • lib/ui/home/deposit/add-card/share-bottomsheet.dart:943:11 • unused_local_variable
+warning • The value of the field '_progressAnimation' isn't used • lib/ui/home/deposit/crypto/confirm_crypto.ui.dart:46:26 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/confirm_crypto.ui.dart:199:54 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/crypto_send.ui.dart:235:52 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/crypto_send.ui.dart:253:63 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/crypto_success.ui.dart:174:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/fund-with-crypto.ui.dart:157:68 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/deposit/crypto/fund-with-crypto.ui.dart:179:64 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: FundTypeBottomSheet.onTap, FundTypeBottomSheet.old • lib/ui/home/deposit/deposit-bottomsheet.dart:14:7 • must_be_immutable
+warning • This default clause is covered by the previous cases • lib/ui/home/deposit/deposit.ui.dart:294:39 • unreachable_switch_default
+warning • The value of the field '_transferApi' isn't used • lib/ui/home/deposit/deposit.vm.dart:16:9 • unused_field
+warning • The value of the field '_transactionApi' isn't used • lib/ui/home/deposit/deposit.vm.dart:18:9 • unused_field
+warning • The value of the local variable 'walletBalance' isn't used • lib/ui/home/finance/finance.ui.dart:691:29 • unused_local_variable
+warning • The value of the local variable 'bvnVerified' isn't used • lib/ui/home/finance/finance.ui.dart:693:29 • unused_local_variable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/finance/finance.ui.dart:844:56 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/finance/finance.ui.dart:883:58 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/home-tab.ui.dart:297:39 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/home-tab.ui.dart:299:52 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: InsightsItem.list, InsightsItem.currency • lib/ui/home/insights/InsightsItem.dart:18:7 • must_be_immutable
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/home/insights/InsightsItem.dart:80:69 • unnecessary_non_null_assertion
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/home/insights/InsightsItem.dart:115:119 • unnecessary_non_null_assertion
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/insights/insights.ui.dart:91:33 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/insights/insights.ui.dart:93:46 • deprecated_member_use
+warning • The value of the field '_pendingNotification' isn't used • lib/ui/home/notification/notification.vm.dart:26:22 • unused_field
+warning • The value of the field '_pendingResponse' isn't used • lib/ui/home/notification/notification.vm.dart:27:11 • unused_field
+warning • Dead code • lib/ui/home/notification/notification.vm.dart:103:32 • dead_code
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: NotificationsListPage.list, NotificationsListPage.title, NotificationsListPage.viewModel • lib/ui/home/notification/notificationListItem.dart:194:7 • must_be_immutable
+warning • The value of the local variable 'type' isn't used • lib/ui/home/notification/notificationListItem.dart:248:35 • unused_local_variable
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/notification/notifications.ui.dart:52:33 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/home/notification/notifications.ui.dart:54:46 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectASCompatibility.onTap, SelectASCompatibility.fromCurrency, SelectASCompatibility.old, SelectASCompatibility.title • lib/ui/home/save-usd/save-usd-deposit-source-sheet.dart:11:7 • must_be_immutable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/save-usd/save-usd-deposit-source-sheet.dart:78:57 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectASCompatibility.onTap, SelectASCompatibility.fromCurrency, SelectASCompatibility.old, SelectASCompatibility.title • lib/ui/home/save-usd/withdraw/withdraw-usd-deposit-source-sheet.dart:11:7 • must_be_immutable
+warning • Unused import: 'package:mxe_mobile/core/enum/banks.dart' • lib/ui/home/send/select-bank-sheet.dart:6:8 • unused_import
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectTransferCurrencyBottomSheet.onTap, SelectTransferCurrencyBottomSheet.old, SelectTransferCurrencyBottomSheet.title • lib/ui/home/send/select-transfer-currency.dart:11:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SendFundsTypeBottomSheet.onTap, SendFundsTypeBottomSheet.old • lib/ui/home/send/send-bottomsheet.dart:12:7 • must_be_immutable
+warning • This default clause is covered by the previous cases • lib/ui/home/send/send.ui.dart:232:37 • unreachable_switch_default
+warning • The '!' will have no effect because the receiver can't be null • lib/ui/home/send/send.vm.dart:1177:22 • unnecessary_non_null_assertion
+warning • The left operand can't be null, so the right operand is never executed • lib/ui/home/send/send.vm.dart:1200:61 • dead_null_aware_expression
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/home/send/send.vm.dart:1220:9 • invalid_null_aware_operator
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/verification/bvn-ui.dart:328:57 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/verification/bvn-ui.dart:331:44 • deprecated_member_use
+warning • The stack trace variable 'stacktrace' isn't used and can be removed • lib/ui/home/verification/faceVerificationScreen.dart:111:25 • unused_catch_stack
+warning • Unused import: 'package:mxe_mobile/utils/string-extensions.dart' • lib/ui/home/verification/verificaation_complete.dart:4:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/verification/verification-id-number.ui.dart:90:55 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/verification/verification-id-number.ui.dart:93:48 • deprecated_member_use
+warning • Unused import: 'package:flutter/material.dart' • lib/ui/home/verification/verification-id-number.vm.dart:1:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/base.vm.dart' • lib/ui/home/verification/verification-id-number.vm.dart:2:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/services/web-services/transactions-api-service.dart' • lib/ui/home/verification/verification-id-number.vm.dart:3:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/locator.dart' • lib/ui/home/verification/verification-id-number.vm.dart:4:8 • unused_import
+warning • Unused import: 'package:modal_bottom_sheet/modal_bottom_sheet.dart' • lib/ui/home/verification/verification-into.ui.dart:9:8 • unused_import
+warning • The receiver can't be null, so the null-aware operator '?.' is unnecessary • lib/ui/home/verification/verification-into.ui.dart:66:48 • invalid_null_aware_operator
+warning • Unused import: 'package:flutter_svg/flutter_svg.dart' • lib/ui/home/wallet/wallet.ui.dart:19:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/base.ui.dart' • lib/ui/home/wallet/wallet.ui.dart:20:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/utils/string-extensions.dart' • lib/ui/home/wallet/wallet.ui.dart:25:8 • unused_import
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/home/wallet/wallet.ui.dart:118:47 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/ui/onboarding/onboarding.ui.dart:108:61 • deprecated_member_use
+   info • 'MaterialStateProperty' is deprecated and shouldn't be used. Use WidgetStateProperty instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/profile/beneficiaries/beneficiaries.ui.dart:57:33 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/ui/profile/beneficiaries/beneficiaries.ui.dart:59:46 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: BeneficiariesListPage.list, BeneficiariesListPage.title • lib/ui/profile/beneficiaries/beneficiariesListItem.dart:15:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: BillPaymentBeneficiariesListPage.list, BillPaymentBeneficiariesListPage.title • lib/ui/profile/beneficiaries/billl-payment/bill-payment-benediciaries.ui.dart:15:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: TransferBeneficiariesListPage.list, TransferBeneficiariesListPage.title • lib/ui/profile/beneficiaries/transfer/transfer-beneficiaries.ui.dart:17:7 • must_be_immutable
+warning • This default clause is covered by the previous cases • lib/ui/profile/beneficiaries/transfer/transfer-beneficiaries.ui.dart:149:33 • unreachable_switch_default
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeTrackColor instead. This feature was deprecated after v3.24.0-0.2.pre • lib/ui/profile/schedule-payment/edit-schedule-payment.ui.dart:184:33 • deprecated_member_use
+warning • Unused import: 'package:mxe_mobile/core/enum/eSchedule.dart' • lib/ui/profile/schedule-payment/schedule-payment.ui.dart:5:8 • unused_import
+warning • Unused import: 'dart:convert' • lib/ui/profile/schedule-payment/schedule-payment.vm.dart:369:8 • unused_import
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectASTimeline.onTap, SelectASTimeline.fromCurrency, SelectASTimeline.old, SelectASTimeline.title • lib/ui/profile/statement/as-timeline-sheet.dart:11:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: SelectASCompatibility.onTap, SelectASCompatibility.fromCurrency, SelectASCompatibility.old, SelectASCompatibility.title • lib/ui/profile/statement/statement_accounttype-sheet.dart:11:7 • must_be_immutable
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/utils/arrow.dart:44:48 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/utils/arrow.dart:44:78 • deprecated_member_use
+warning • The left operand can't be null, so the right operand is never executed • lib/utils/device-id.dart:8:30 • dead_null_aware_expression
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: ImagePickerBottomSheet.file, ImagePickerBottomSheet.photo • lib/utils/file-picker-utils.dart:81:7 • must_be_immutable
+warning • Unused import: 'package:flutter_svg/flutter_svg.dart' • lib/utils/image-utils.dart:2:8 • unused_import
+warning • Unused import: 'package:mxe_mobile/core/enum/bills-enum.dart' • lib/utils/image-utils.dart:3:8 • unused_import
+warning • The stack trace variable 'stackTrace' isn't used and can be removed • lib/utils/initializer.dart:171:17 • unused_catch_stack
+   info • 'DioError' is deprecated and shouldn't be used. Use DioException instead. This will be removed in 6.0.0 • lib/utils/network_exception.dart:228:47 • deprecated_member_use
+warning • The exception variable 'e' isn't used, so the 'catch' clause can be removed • lib/utils/network_exception.dart:292:35 • unused_catch_clause
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:194:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:386:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:578:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:787:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:992:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:1184:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:1376:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:1568:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:1759:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:1951:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:2143:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:2335:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:2527:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:2719:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:2911:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:3121:17 • non_nullable_equals_parameter
+warning • The parameter type of '==' operators should be non-nullable • lib/utils/network_exception.freezed.dart:3326:17 • non_nullable_equals_parameter
+   info • The import of 'package:flutter/material.dart' is unnecessary because all of the used elements are also provided by the import of 'package:flutter/foundation.dart' • lib/utils/result-model-isolate.dart:5:8 • unnecessary_import
+warning • The left operand can't be null, so the right operand is never executed • lib/utils/string-extensions.dart:449:40 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/utils/string-extensions.dart:449:67 • dead_null_aware_expression
+warning • The left operand can't be null, so the right operand is never executed • lib/utils/string-extensions.dart:450:53 • dead_null_aware_expression
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: BannerImages.banner • lib/widgets/ad-banner.dart:5:7 • must_be_immutable
+warning • The value of the field '_pageController' isn't used • lib/widgets/ad-banner.dart:19:23 • unused_field
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/biometric-auth-widget.dart:135:39 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/widgets/crypto_currency_withdrawal.dart:146:59 • deprecated_member_use
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: UiButton.radius • lib/widgets/custom_btn.dart:10:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: ChartsPage.data • lib/widgets/doghnut-chart.dart:5:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: DualActionSheet.title, DualActionSheet.subTitle, DualActionSheet.actionTitle, DualActionSheet.icon, DualActionSheet.onTap • lib/widgets/dual-action-sheet.dart:11:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: UserNameWidget.textColor, UserNameWidget.bgColor, UserNameWidget.textSize, UserNameWidget.textStyle • lib/widgets/initials-widget.dart:6:7 • must_be_immutable
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: Input.autofillHints, Input.errorText • lib/widgets/input.dart:6:7 • must_be_immutable
+warning • The operand can't be 'null', so the condition is always 'true' • lib/widgets/statefull-wrapper.dart:14:23 • unnecessary_null_comparison
+warning • This class (or a class that this class inherits from) is marked as '@immutable', but one or more of its instance fields aren't final: ThemeModeBottomSheet.light, ThemeModeBottomSheet.dark, ThemeModeBottomSheet.defaultOs • lib/widgets/theme-mode-bottomsheet.dart:76:7 • must_be_immutable
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeTrackColor instead. This feature was deprecated after v3.24.0-0.2.pre • lib/widgets/theme-mode-bottomsheet.dart:127:23 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeTrackColor instead. This feature was deprecated after v3.24.0-0.2.pre • lib/widgets/theme-mode-bottomsheet.dart:158:29 • deprecated_member_use
+   info • 'activeColor' is deprecated and shouldn't be used. Use activeTrackColor instead. This feature was deprecated after v3.24.0-0.2.pre • lib/widgets/theme-mode-bottomsheet.dart:189:29 • deprecated_member_use
+   info • 'color' is deprecated and shouldn't be used. Use colorFilter instead • lib/widgets/transaction-pin/bills-pin.dart:47:19 • deprecated_member_use
+warning • The operand can't be 'null', so the condition is always 'true' • lib/widgets/transaction-pin/bills-pin.dart:83:40 • unnecessary_null_comparison
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:83:26 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:84:15 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:84:51 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:85:7 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:86:7 • deprecated_member_use
+   info • 'MaterialState' is deprecated and shouldn't be used. Use WidgetState instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/widgets/transaction-pin/number-input.dart:87:7 • deprecated_member_use
+warning • The operand can't be 'null', so the condition is always 'true' • lib/widgets/transaction-pin/transaction-pin-bottomsheet.dart:94:46 • unnecessary_null_comparison
+warning • The left operand can't be null, so the right operand is never executed • lib/widgets/transaction-pin/transfer-pin.vm.dart:34:39 • dead_null_aware_expression
+
+371 issues found. (ran in 12.3s)
