@@ -62,9 +62,3 @@ class IDSelectionSheet extends StatelessWidget {
 }
 }
 
-// void showIDSelectionSheet(BuildContext context, Function(String) onSelect) {
-//   showModalBottomSheet(
-//     context: context,
-//     builder: (context) => IDSelectionSheet(onSelect: onSelect),
-//   );
-// }

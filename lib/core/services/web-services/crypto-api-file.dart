@@ -36,24 +36,6 @@ class CryptoMarketApiService {
     }
   }
 
-  /// **Fetch watchlist currencies**
-  // Future<List<Map<String, dynamic>>> fetchWatchlistCurrencies() async {
-  //   try {
-  //     // debugPrint("📡 Fetching watchlist currencies...");
-  //     final response = await _dio.get(ApiRoutes.getMarketPrice);
-
-  //     if (response.statusCode == 200) {
-  //       return _parseResponse(response.data);
-  //     } else {
-  //       throw NetworkExceptions.defaultError(
-  //           "Failed to fetch watchlist: ${response.statusCode}");
-  //     }
-  //   } on DioError catch (e) {
-  //     return _handleDioError(e, fetchWatchlistCurrencies);
-  //   } catch (e) {
-  //     throw NetworkExceptions.unexpectedError();
-  //   }
-  // }
 
   /// **Fetch top movers**
   Future<List<Map<String, dynamic>>> fetchTopMoversCurrencies() async {
@@ -101,11 +83,7 @@ class CryptoMarketApiService {
   }) async {
     try {
       final url = ApiRoutes.cryptoGraphs(market);
-      // debugPrint("🔍 Fetching historical data for $market...");
-      // debugPrint("📡 Full URL: $url");
-      // debugPrint(
-      //     "🔹 Query Parameters: period=$period, limit=$limit, interval=$interval, date=${date?.toUtc().toIso8601String()}");
-
+    
       final queryParameters = {
         "period": period,
         "limit": limit,
@@ -294,21 +272,11 @@ class CryptoMarketApiService {
     }
   }
 
-  /// **Fetch ticker price**
-  /// Fetches the ticker price for a given currency.
-  /// Returns a map containing the ticker data.
-  /// Throws an exception if the API call fails or if the response is invalid.
-  /// Example usage:
-  /// ```dart
-  /// final tickerData = await cryptoApiService.getTicker("BTC");
-  ///
+
   Future<Map<String, dynamic>> getTicker(String currency) async {
     try {
       final response = await _dio.get(ApiRoutes.getTicker(currency));
-      // debugPrint("API Response: ${response.data}");
-      // debugPrint("👉 Raw Response Type: ${response.data.runtimeType}");
-
-      // ✅ Decode if response is a raw JSON string
+      
       final responseData =
           response.data is String ? jsonDecode(response.data) : response.data;
 
@@ -387,43 +355,6 @@ class CryptoMarketApiService {
     }
   }
 
-  // Future<Map<String, dynamic>> swapCrypto(
-  //     Map<String, dynamic> requestBody) async {
-  //   try {
-  //     debugPrint("🚀 Swap request: $requestBody");
-
-  //     final response = await _dio.post(
-  //       ApiRoutes.swapCrypto,
-  //       data: requestBody,
-  //     );
-
-  //     debugPrint("📡 Swap response: ${response.data}");
-
-  //     // ✅ Ensure we always return a Map
-  //     if (response.data is Map<String, dynamic>) {
-  //       return response.data;
-  //     } else {
-  //       return {"success": false, "message": "Invalid response format"};
-  //     }
-  //   } catch (e) {
-  //     debugPrint("❌ Error swapping crypto: $e");
-
-  //     // ✅ Handle DioError properly
-  //     if (e is DioError && e.response?.data != null) {
-  //       if (e.response!.data is Map<String, dynamic>) {
-  //         return e.response!.data;
-  //       } else {
-  //         return {"success": false, "message": e.response!.data.toString()};
-  //       }
-  //     }
-
-  //     // ✅ Always return a Map
-  //     return {
-  //       "success": false,
-  //       "message": "Network error: Please check your connection"
-  //     };
-  //   }
-  // }
 
   Future getUserDetails(String quidaxId) async {
     try {
@@ -441,8 +372,7 @@ class CryptoMarketApiService {
   Future getCoinSymbolDetails(String symbol) async {
     try {
       final response = await _dio.get(ApiRoutes.coinSymbol(symbol));
-      // debugPrint("🔗 API URL:::::::::: ${ApiRoutes.coinSymbol(symbol)}");
-      // debugPrint("🔗 API Response:::::::::: ${response.data}");
+  
       if (response.statusCode == 200 && response.data['success'] == true) {
         return response.data['data']; // Return coin details
       } else {
@@ -473,46 +403,6 @@ class CryptoMarketApiService {
     }
   }
 
-  /// **Get user watchlist**
-  // Future<List<Map<String, dynamic>>> getUserWatchlist() async {
-  //   try {
-  //     final response = await _dio.get(ApiRoutes.getWatchlist);
-
-  //     if (response.statusCode == 200) {
-  //       return _parseResponse(response.data);
-  //     } else {
-  //       throw NetworkExceptions.defaultError("Failed to fetch watchlist");
-  //     }
-  //   } on DioError catch (e) {
-  //     return _handleDioError(e, getUserWatchlist);
-  //   } catch (e) {
-  //     debugPrint("❌ Watchlist fetch error: $e");
-  //     return [];
-  //   }
-  // }
-  /// **Get user watchlist**
-  // /// **Get user watchlist**
-  // Future<List<Map<String, dynamic>>> getUserWatchlist() async {
-  //   try {
-  //     final user = userService.userCredentials.value;
-  //     final response = await _dio.get(
-  //       ApiRoutes.getWatchlist,
-  //       queryParameters: {"userId": user.id}, // Use queryParameters for GET
-  //     );
-
-  //     if (response.statusCode == 200) {
-  //       return _parseResponse(response.data);
-  //     } else {
-  //       throw NetworkExceptions.defaultError("Failed to fetch watchlist");
-  //     }
-  //   } on DioError catch (e) {
-  //     debugPrint("❌ Watchlist fetch error: ${e.response?.data}");
-  //     return [];
-  //   } catch (e) {
-  //     debugPrint("❌ Watchlist fetch error: $e");
-  //     return [];
-  //   }
-  // }
 
   /// **Add currency to watchlist**
   Future<void> addToWatchlist(String coinId) async {
@@ -548,70 +438,6 @@ class CryptoMarketApiService {
     }
   }
 
-  /// **Get user watchlist**
-  // Future<List<Map<String, dynamic>>> getUserWatchlist() async {
-  //   try {
-  //     final user = userService.userCredentials.value;
-  //     final response = await _dio.get(
-  //       ApiRoutes.getWatchlist,
-  //       queryParameters: {"userId": user.id},
-  //     );
-
-  //     if (response.statusCode == 200) {
-  //       return _parseResponse(response.data);
-  //     } else {
-  //       throw NetworkExceptions.defaultError("Failed to fetch watchlist");
-  //     }
-  //   } on DioError catch (e) {
-  //     debugPrint("❌ Watchlist fetch error: ${e.response?.data}");
-  //     return [];
-  //   } catch (e) {
-  //     debugPrint("❌ Watchlist fetch error: $e");
-  //     return [];
-  //   }
-  // }
-
-  /// **Get user watchlist**
-  // Future<List<Map<String, dynamic>>> getUserWatchlist() async {
-  //   if (isLoading) return [];
-  //   isLoading = true;
-  //   try {
-  //     final user = userService.userCredentials.value;
-
-  //     // 🔍 DEBUG: Check token status before making request
-  //     final token = await getIt<AuthenticationRepository>().getUserToken();
-  //     debugPrint("🔍 WATCHLIST DEBUG:");
-  //     debugPrint("🔍 User ID: ${user.id}");
-  //     debugPrint("🔍 Token exists: ${token != null}");
-  //     debugPrint("🔍 Token length: ${token?.length}");
-  //     debugPrint("🔍 Making watchlist request...");
-
-  //     final response = await _dio.get(
-  //       ApiRoutes.getWatchlist,
-  //       queryParameters: {"userId": user.id},
-  //     );
-
-  //     debugPrint("🔍 Watchlist response status: ${response.statusCode}");
-  //     debugPrint("🔍 Watchlist response data: ${response.data}");
-
-  //     if (response.statusCode == 200) {
-  //       return _parseResponse(response.data);
-  //     } else {
-  //       throw NetworkExceptions.defaultError("Failed to fetch watchlist");
-  //     }
-  //   } on DioError catch (e) {
-  //     debugPrint("❌ Watchlist DioError: ${e.response?.statusCode}");
-  //     debugPrint("❌ Watchlist error data: ${e.response?.data}");
-  //     debugPrint("❌ Watchlist error message: ${e.message}");
-  //     return [];
-  //   } catch (e) {
-  //     debugPrint("❌ Watchlist general error: $e");
-  //     return [];
-  //   } finally {
-  //     isLoading = false;
-  //     debugPrint("🔍 Watchlist loading complete");
-  //   }
-  // }
 
   static bool _isLoading = false;
   static DateTime? _lastSuccessfulLoad;
@@ -683,35 +509,4 @@ class CryptoMarketApiService {
     }
   }
 
-  // /// **Remove currency from watchlist**
-  // Future<void> removeFromWatchlist(String symbol) async {
-  //   try {
-  //     final user = userService.userCredentials.value;
-  //     final response = await _dio.delete(
-  //       ApiRoutes.removeFromWatchlist,
-  //       data: {
-  //         "userId": user.id,
-  //         "coinId": symbol.toLowerCase(),
-  //       },
-  //     );
-
-  //     // Handle success and not found (already removed) as success
-  //     if (response.statusCode == 200 ||
-  //         response.statusCode == 204 ||
-  //         response.statusCode == 404) {
-  //       return; // Success - either removed or wasn't there
-  //     } else {
-  //       throw NetworkExceptions.defaultError("Failed to remove from watchlist");
-  //     }
-  //   } on DioError catch (e) {
-  //     // Handle 404 not found (already removed) as success
-  //     if (e.response?.statusCode == 404) {
-  //       return; // Not in watchlist - treat as success
-  //     }
-  //     throw NetworkExceptions.getDioException(e);
-  //   } catch (e) {
-  //     debugPrint("❌ Remove from watchlist error: $e");
-  //     throw NetworkExceptions.unexpectedError();
-  //   }
-  // }
 }

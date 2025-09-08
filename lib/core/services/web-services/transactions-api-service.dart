@@ -5,10 +5,8 @@ import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
 import 'package:mxe_mobile/constant/api-routes.dart';
 import 'package:mxe_mobile/constant/constants.dart';
-import 'package:mxe_mobile/core/enum/eSchedule.dart';
 import 'package:mxe_mobile/core/enum/fundtype-enum.dart';
 import 'package:mxe_mobile/core/enum/status-enum.dart';
-import 'package:mxe_mobile/core/model/card-response.dart';
 import 'package:mxe_mobile/core/model/inflow-model.dart';
 import 'package:mxe_mobile/core/model/insights-model.dart';
 import 'package:mxe_mobile/core/model/request/card-request.dart';
@@ -30,7 +28,6 @@ import 'base-api.dart';
 class TransactionsApiService {
   final AuthenticationRepository authenticationRepository;
   TransactionsApiService({required this.authenticationRepository});
-  final FirebaseMessaging _fcm = FirebaseMessaging.instance;
   StorageService storageService = getIt<StorageService>();
   UserService userService = getIt<UserService>();
   AppCache cache = getIt<AppCache>();
@@ -407,23 +404,28 @@ class TransactionsApiService {
 
   Future createCard({CreateCardReq? request}) async {
     try {
-      // String userId = await authenticationRepository.getUserId()?? "";
       String userId = await getIt<AuthenticationRepository>().getUserId() ?? "";
-      // debugPrint("This is the User ID: $userId");
-      // debugPrint("Request::::::::::: ${request?.toJson()}");
+      debugPrint("🔍 Creating card for user: $userId");
+      debugPrint("🔍 Request data: ${request?.toJson()}");
+
       Response response = await connect()
           .post(ApiRoutes.createCard(userId), data: request?.toJson());
-      // debugPrint('API RESPONSE:::::::..... ${response.data}');
+
+      debugPrint("🔍 API Response Status: ${response.statusCode}");
+      debugPrint("🔍 API Response Data: ${response.data}");
+
       final parser = ResModelParser(response.data);
       return await parser.parseInBackground();
-      // return resModelFromJson(response.data);
     } on DioError catch (e) {
-      debugPrint("DioError Catch:::::::: ${e.response?.data ?? e.message}");
+      debugPrint("❌ DioError in createCard: ${e.message}");
+      debugPrint("❌ Response data: ${e.response?.data}");
+      debugPrint("❌ Status code: ${e.response?.statusCode}");
+
       return resModelFromJson(
         e.response?.data ?? getErrorFromDio(e),
       );
     } catch (e) {
-      print('error.....................: $e');
+      debugPrint("❌ Unexpected error in createCard: $e");
       return ResModel(message: e.toString(), statusCode: 400);
     }
   }
@@ -431,29 +433,35 @@ class TransactionsApiService {
   Future<ResModel> getCardDetails(
       String cardId, bool includeTransactions) async {
     try {
+      debugPrint("🔍 Fetching card details for ID: $cardId");
+      debugPrint("🔍 Include transactions: $includeTransactions");
+
       Response response = await connect().get(
         ApiRoutes.getCardDetails(cardId, includeTransactions),
       );
 
-      // debugPrint("Raw Response: ${response.data}");
+      debugPrint("🔍 Card details API Response Status: ${response.statusCode}");
+      debugPrint("🔍 Card details API Response Data: ${response.data}");
 
       final parser = ResModelParser(response.data);
       ResModel res = await parser.parseInBackground();
 
       if (res.message == "Request Successful" && res.data != null) {
-        // debugPrint("Card details successfully retrieved.");
+        debugPrint("✅ Card details successfully retrieved.");
         return res;
       } else {
-        // debugPrint("API Error: ${res.message}");
+        debugPrint("❌ API Error: ${res.message}");
         return ResModel(
             message: res.message ?? "Failed to retrieve card details.",
             statusCode: response.statusCode ?? 400);
       }
     } on DioError catch (e) {
-      debugPrint("DioError: ${e.message}");
+      debugPrint("❌ DioError in getCardDetails: ${e.message}");
+      debugPrint("❌ Response data: ${e.response?.data}");
+      debugPrint("❌ Status code: ${e.response?.statusCode}");
       return resModelFromJson(e.response?.data ?? getErrorFromDio(e));
     } catch (e) {
-      debugPrint("Unexpected Error: $e");
+      debugPrint("❌ Unexpected Error in getCardDetails: $e");
       return ResModel(message: e.toString(), statusCode: 400);
     }
   }
@@ -835,56 +843,4 @@ class TransactionsApiService {
   }
 }
 
-
-
-//   Future<ResModel> payWithCard({
-//   required num amount,
-//   required String currency,
-//   required String cardName,
-//   required String cardNumber,
-//   required String expiry,
-//   required String cvv,
-// }) async {
-//   try {
-//     Response response = await connect().post(
-//       // ApiRoutes.payWithCard,
-//       // data: {
-//       //   "amount": amount,
-//       //   "currency": currency,
-//       //   "cardName": cardName,
-//       //   "cardNumber": cardNumber,
-//       //   "expiry": expiry,
-//       //   "cvv": cvv,
-//       // },
-//     );
-//     return resModelFromJson(response.data);
-//   } on DioError catch (e) {
-//     return resModelFromJson(e.response?.data ?? getErrorFromDio(e));
-//   } catch (e) {
-//     return ResModel(message: e.toString(), statusCode: 400);
-//   }
-// }
-
-  // Future freezeCard({required cardId}) async {
-  //   try {
-  //     Response response = await connect().patch(
-  //         ApiRoutes.freezeCard(
-  //             await authenticationRepository.getUserId() ?? ""),
-  //         data: {
-  //           "userId": await authenticationRepository.getUserId(),
-  //           "freezeStatus": !(appCache.cardModel?.value.freezeStatus ?? false)
-  //         });
-
-  //     debugPrint(response.data);
-  //     final parser = ResModelParser(response.data);
-  //     return await parser.parseInBackground();
-  //     // return resModelFromJson(response.data);
-  //   } on DioError catch (e) {
-  //     return resModelFromJson(
-  //       e.response?.data ?? getErrorFromDio(e),
-  //     );
-  //   } catch (e) {
-  //     return ResModel(message: e.toString(), statusCode: 400);
-  //   }
-  // }
 

@@ -21,7 +21,6 @@ class ProgressStepIndicator extends StatelessWidget {
           children: [
             32.sbW,
             _buildStepIndicator(1, displayStep),
-            // _buildStepIndicator(1, currentStep >= 1, currentStep > 1),
             Expanded(
               child: Divider(
                 thickness: 2,
@@ -30,7 +29,6 @@ class ProgressStepIndicator extends StatelessWidget {
             ),
             _buildStepIndicator(2, displayStep),
 
-            // _buildStepIndicator(2, currentStep >= 2, currentStep > 2),
             Expanded(
               child: Divider(
                 thickness: 2,
@@ -39,7 +37,6 @@ class ProgressStepIndicator extends StatelessWidget {
             ),
             _buildStepIndicator(3, displayStep),
 
-            // _buildStepIndicator(3, currentStep >= 3, currentStep > 3),
             32.sbW,
           ],
         ),

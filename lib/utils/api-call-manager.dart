@@ -16,20 +16,16 @@ class ApiCallManager {
     if (lastCall != null) {
       final timeSinceLastCall = DateTime.now().difference(lastCall);
       if (timeSinceLastCall < deduplicationWindow) {
-        debugPrint(
-            "🔄 API call deduplicated for key: $key (${timeSinceLastCall.inMilliseconds}ms ago)");
         return _pendingCalls[key] as T;
       }
     }
 
     // Check if there's already a pending call
     if (_pendingCalls.containsKey(key)) {
-      debugPrint("🔄 Returning existing pending call for key: $key");
       return await _pendingCalls[key] as T;
     }
 
     // Create new call
-    debugPrint("🚀 Starting new API call for key: $key");
     final future = call();
     _pendingCalls[key] = future;
 
@@ -37,7 +33,6 @@ class ApiCallManager {
       final result = await future;
       _pendingCalls.remove(key);
       _lastCallTime[key] = DateTime.now();
-      debugPrint("✅ API call completed for key: $key");
       return result;
     } catch (e) {
       _pendingCalls.remove(key);

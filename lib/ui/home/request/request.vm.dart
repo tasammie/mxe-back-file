@@ -14,7 +14,6 @@ import 'package:mxe_mobile/utils/string-extensions.dart';
 import 'package:mxe_mobile/widgets/toast.dart';
 import 'package:mxe_mobile/widgets/transaction-success/transaction-success-widget.dart';
 
-/// ViewModel for handling fund requests with improved architecture
 class RequestViewModel extends BaseViewModel {
   // Constants
   static const double minimumAmount = 50.0;
@@ -62,7 +61,6 @@ class RequestViewModel extends BaseViewModel {
     super.dispose();
   }
 
-  /// Initialize the view model with saved data
   Future<void> initialize() async {
     await loadSavedBeneficiary();
     await loadBeneficiaries();
@@ -71,11 +69,7 @@ class RequestViewModel extends BaseViewModel {
   /// Load beneficiaries from API or repository
   Future<void> loadBeneficiaries() async {
     try {
-      // Replace this with actual API call to fetch beneficiaries
-      // final beneficiaryList = await transactionApi.getBeneficiaries();
-      // beneficiaries.value = beneficiaryList;
-
-      // For now, load from repository or initialize empty
+   
       beneficiaries.value = [];
     } catch (error) {
       debugPrint('Error loading beneficiaries: $error');

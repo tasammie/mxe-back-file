@@ -106,22 +106,11 @@ class PerformanceMonitor {
   void printPerformanceSummary() {
     final summary = getPerformanceSummary();
 
-    debugPrint("📊 PERFORMANCE SUMMARY:");
-    debugPrint("=" * 50);
-
     for (final entry in summary.entries) {
       final data = entry.value as Map<String, dynamic>;
-      debugPrint("${entry.key}:");
-      debugPrint("  Count: ${data['count']}");
-      debugPrint("  Total: ${data['totalDuration']}ms");
-      debugPrint("  Average: ${data['averageDuration']}ms");
-      debugPrint(
-          "  Range: ${data['minDuration']}ms - ${data['maxDuration']}ms");
-      debugPrint("  Last: ${data['lastExecution']}");
-      debugPrint("");
+
     }
 
-    debugPrint("Operation Order:");
     for (int i = 0; i < _operationOrder.length; i++) {
       debugPrint("  ${i + 1}. ${_operationOrder[i]}");
     }

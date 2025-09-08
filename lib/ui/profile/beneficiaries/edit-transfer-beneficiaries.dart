@@ -112,22 +112,7 @@ class _EditTBeneficiaryPageState extends State<EditTBeneficiaryPage> {
                             ),
                           ),
                           16.sbH,
-                          // Input(
-                          //   hintText: "Phone Number",
-                          //   prefixWidget: Row(
-                          //     mainAxisSize: MainAxisSize.min,
-                          //     children: [
-                          //       16.sbW,
-                          //       SvgPicture.asset('ngn-flag'.svg),
-                          //       5.sbW,
-                          //       const Text("+234"),
-                          //       5.sbW,
-                          //       const Icon(Icons.keyboard_arrow_down_rounded)
-                          //     ],
-                          //   ),
-                          //   readOnly: false,
-                          //   onChanged: (v) => {},
-                          // ),
+                        
                           Input(
                             hintText: "Account number/IBAN",
                             readOnly: false,

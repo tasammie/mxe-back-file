@@ -473,42 +473,7 @@ class ProfileListItem extends StatelessWidget {
   }
 }
 
-// class ProfileListItem extends StatelessWidget {
-//   final String title;
-//   final String icon;
-//   final Function()? onTap;
-//   final Widget? trailing;
-//   const ProfileListItem(
-//       {super.key,
-//       required this.title,
-//       required this.icon,
-//       this.onTap,
-//       this.trailing});
 
-//   @override
-//   Widget build(BuildContext context) {
-//     return GestureDetector(
-//       onTap: onTap,
-//       behavior: HitTestBehavior.opaque,
-//       child: Container(
-//         padding: const EdgeInsets.symmetric(vertical: 16),
-//         child: Row(
-//           children: [
-//             SvgPicture.asset(icon.svg),
-//             16.sbW,
-//             Text(
-//               title,
-//               style: AppTextStyle.labelMdRegular
-//                   .copyWith(color: AppColors.bgContrast),
-//             ),
-//             const Spacer(),
-//             trailing ?? SvgPicture.asset("chevron-right".svg),
-//           ],
-//         ),
-//       ),
-//     );
-//   }
-// }
 
 class FrameWidget extends StatelessWidget {
   final Widget? child;

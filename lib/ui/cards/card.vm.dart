@@ -111,6 +111,11 @@ class CardViewModel extends BaseViewModel {
 
     try {
       final userId = await _authRepo.getUserId();
+      debugPrint("🔍 Creating card for user: $userId");
+      debugPrint("🔍 Card name: $cardName");
+      debugPrint("🔍 Card color: ${cardColor.value.value}");
+      debugPrint("🔍 Design index: ${cardColors.indexOf(cardColor.value)}");
+
       final request = CreateCardReq(
         nameOnCard: cardName,
         cardColor: cardColor.value.value.toString(),
@@ -118,24 +123,31 @@ class CardViewModel extends BaseViewModel {
         userId: userId,
       );
 
+      debugPrint("🔍 Request data: ${request.toJson()}");
       final response = await _transactionsApi.createCard(request: request);
+      debugPrint("🔍 API Response: ${response.toJson()}");
 
       if (response.isSuccessful || response.responseCode == '000') {
         showCustomToast("Virtual card created successfully!");
 
-        final cardId = response.data?['cardId'];
+        final cardId = response.data?['cardId'] ?? response.data?['_id'];
         if (cardId != null) {
+          debugPrint("🔍 Card created with ID: $cardId");
           await getUserCardDetails(cardId);
           navigationService.navigateToReplace(Routes.manageCardRoute);
+        } else {
+          debugPrint("⚠️ No card ID returned in response");
+          showCustomToast("Card created but ID not found. Please refresh.");
         }
         return response;
       } else {
+        debugPrint("❌ Card creation failed: ${response.message}");
         showCustomToast(response.message ?? "Failed to create card");
         return response;
       }
     } catch (e) {
-      debugPrint("Card creation error: $e");
-      showCustomToast(genericErrorMessage);
+      debugPrint("❌ Card creation error: $e");
+      showCustomToast("Failed to create card: ${e.toString()}");
       return null;
     } finally {
       stopLoader();
@@ -175,14 +187,27 @@ class CardViewModel extends BaseViewModel {
           throw Exception("Failed to fetch user details");
         }
 
-        midenCardId = userResponse.data['miden_card_id'];
+        // Check for different possible card ID field names
+        midenCardId = userResponse.data['miden_card_id'] ??
+            userResponse.data['cardId'] ??
+            userResponse.data['virtualCardId'];
+
         if (midenCardId?.isEmpty ?? true) {
-          throw Exception("No virtual card found");
+          debugPrint("❌ No virtual card found in user data");
+          debugPrint(
+              "Available user data fields: ${userResponse.data.keys.toList()}");
+          showCustomToast(
+              "No virtual card found. Please create a virtual card first.");
         }
       }
 
+      if (midenCardId == null) {
+        throw Exception(
+            "No virtual card found. Please create a virtual card first.");
+      }
+
       final response = await _transactionsApi.getCardDetails(
-          midenCardId!, includeTransactions);
+          midenCardId, includeTransactions);
       final cardData = response.data;
 
       if (response.isSuccess &&
@@ -463,7 +488,11 @@ class CardViewModel extends BaseViewModel {
     // Fetch from API
     final userResponse = await _transactionsApi.getUser();
     if (userResponse.isSuccess && userResponse.data != null) {
-      final cardId = userResponse.data['miden_card_id'];
+      // Check for different possible card ID field names
+      final cardId = userResponse.data['miden_card_id'] ??
+          userResponse.data['cardId'] ??
+          userResponse.data['virtualCardId'];
+
       if (cardId?.isNotEmpty ?? false) {
         appCache.cachedCardId = cardId;
         return cardId;

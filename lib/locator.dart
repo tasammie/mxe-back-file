@@ -75,21 +75,15 @@ import 'package:flutter/foundation.dart';
 GetIt getIt = GetIt.I;
 
 dependenciesInjectorSetup() {
-  debugPrint("🔧 Setting up dependency injection...");
 
-  // ✅ Register only essential services first (lightweight)
   _registerEssentialServices();
 
-  // ✅ Register ViewModels (lightweight - just class registration)
   _registerViewModels();
 
-  // ✅ Register remaining services (lightweight)
   _registerRemainingServices();
 
-  debugPrint("✅ Dependency injection setup completed");
 }
 
-// ✅ Register only essential services
 void _registerEssentialServices() {
   // Services that are absolutely required for app startup
   getIt.registerLazySingleton<NavigationService>(() => NavigationService());
@@ -98,7 +92,6 @@ void _registerEssentialServices() {
   getIt.registerLazySingleton<AppSessionManager>(() => AppSessionManager());
 }
 
-// ✅ Register ViewModels (just class registration - no instantiation)
 void _registerViewModels() {
   // Auth ViewModels
   getIt.registerFactory<OnBoardingViewModel>(() => OnBoardingViewModel());

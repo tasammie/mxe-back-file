@@ -135,9 +135,7 @@ class _ReviewDataPageState extends State<ReviewDataPage> {
     );
   }
 
-  /// Helper for rows
-  /// Helper for rows - FIXED VERSION
-  /// Helper for rows - FIXED VERSION
+
   Widget _reviewRow(String title, String? value, {Widget? widget}) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16.0),
@@ -146,11 +144,10 @@ class _ReviewDataPageState extends State<ReviewDataPage> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             crossAxisAlignment:
-                CrossAxisAlignment.start, // Allow multi-line alignment
+                CrossAxisAlignment.start, 
             children: [
-              // Left side - Title (fixed width)
               SizedBox(
-                width: 100.w, // Fixed width for consistency
+                width: 100.w, 
                 child: AutoSizeText(
                   title,
                   style: GoogleFonts.plusJakartaSans(
@@ -164,9 +161,8 @@ class _ReviewDataPageState extends State<ReviewDataPage> {
 
               8.sbW, // Small spacing
 
-              // Right side - Value (flexible width)
               widget != null
-                  ? widget! // Don't expand the widget (like StatusWidget)
+                  ? widget! 
                   : Expanded(
                       child: AutoSizeText(
                         value ?? "",
@@ -189,38 +185,6 @@ class _ReviewDataPageState extends State<ReviewDataPage> {
     );
   }
 
-  ///
-  ///
-  // Widget _reviewRow(String title, String? value, {Widget? widget}) {
-  //   return Padding(
-  //     padding: const EdgeInsets.symmetric(horizontal: 16.0),
-  //     child: Column(
-  //       children: [
-  //         Row(
-  //           mainAxisAlignment: MainAxisAlignment.spaceBetween,
-  //           children: [
-  //             AutoSizeText(
-  //               title,
-  //               style: GoogleFonts.plusJakartaSans(
-  //                   fontWeight: FontWeight.w400,
-  //                   fontSize: 12.sp,
-  //                   color: AppColors.textLight),
-  //             ),
-  //             widget ??
-  //                 AutoSizeText(
-  //                   value ?? "",
-  //                   style: GoogleFonts.plusJakartaSans(
-  //                       fontWeight: FontWeight.w700,
-  //                       fontSize: 16.sp,
-  //                       color: AppColors.bgContrast),
-  //                 ),
-  //           ],
-  //         ),
-  //         const Divider(),
-  //       ],
-  //     ),
-  //   );
-  // }
 
   /// Get SVG image name from provider
   String _getImageFromProvider(BillService? provider) {

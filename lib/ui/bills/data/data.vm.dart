@@ -13,7 +13,6 @@ import 'package:mxe_mobile/ui/home/finance/finance.vm.dart';
 import 'package:mxe_mobile/widgets/toast.dart';
 import 'package:mxe_mobile/widgets/transaction-success/transaction-success-widget.dart';
 
-/// Simplified Data ViewModel - UI state only, data handled by BillsService
 class BuyDataViewModel extends BaseViewModel {
   final BillsService billsService = BillsService();
   final beneficiaryApi = getIt<BeneficiaryApiService>();
@@ -113,35 +112,6 @@ class BuyDataViewModel extends BaseViewModel {
     notifyListeners();
   }
 
-  // Input setters
-  // void setPhone(String? p, {bool useController = false}) {
-  //   phone = p?.trim();
-  //   if (useController && phone != null) {
-  //     phoneNumberController.text = phone!;
-  //   }
-  //   notifyListeners();
-  // }
-
-  // In your BuyDataViewModel, enhance the setPhone method:
-// void setPhone(String? p, {bool useController = false, String? providerCode}) {
-//   phone = p?.trim();
-//   if (useController && phone != null) {
-//     phoneNumberController.text = phone!;
-//   }
-
-//   // 🎯 NEW: Auto-select provider if provided
-//   if (providerCode != null && dataProviders.value.isNotEmpty) {
-//     final matchingProvider = dataProviders.value.firstWhere(
-//       (provider) => provider.code == providerCode,
-//       orElse: () => dataProviders.value.first, // Fallback to first provider
-//     );
-
-//     selectProvider(matchingProvider);
-//     debugPrint('🎯 Auto-selected provider: ${matchingProvider.displayName} for phone: $phone');
-//   }
-
-//   notifyListeners();
-// }
 
   void setPhone(String? p, {bool useController = false, String? providerCode}) {
     // Format the phone number to ensure it has 11 digits with leading zero

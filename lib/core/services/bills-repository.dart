@@ -11,29 +11,22 @@ class BillsRepository {
   bool? saveBeneficiary;
   bool? schedulePayment;
   
-  // ✅ Keep NetworkProvider for airtime compatibility
   NetworkProvider? networkProvider;
   
-  // ✅ Add BillService for data compatibility
   BillService? selectedDataProvider;
   
-  // ✅ Add DataPlan for data purchases
   DataPlan? selectedDataPlan;
   
-  // ✅ Add BillService for cable compatibility
   BillService? selectedCableProvider;
   
-  // ✅ Add CablePlan for cable purchases
   CablePlan? selectedCablePlan;
   
-  // ✅ Add BillService for electricity compatibility
   BillService? selectedElectricityProvider;
 
    EScheduleType? scheduleType;
   
-  ElectricityProviderEnum? electricityProviderEnum; // Keep for backward compatibility
-  // BettingProviderEnum? bettingProvider;
-  // CableEnum? cableProvider; // Keep for backward compatibility
+  ElectricityProviderEnum? electricityProviderEnum; 
+ 
   CableMeta? cableProvider;
   String? meterNo;
   String? betUserID;

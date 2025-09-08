@@ -36,7 +36,6 @@ class BiometricAuthController {
   /// Perform biometric authentication and login
   Future<bool> authenticateWithBiometrics() async {
     try {
-      debugPrint('🔐 Starting biometric authentication...');
 
       // Check if biometric auth is available
       if (!await canUseBiometricAuth()) {
@@ -75,8 +74,7 @@ class BiometricAuthController {
         return false;
       }
 
-      // For biometric login, we need to get the phone number from the user service
-      // or use the stored email to retrieve user details
+     
       final userService = getIt<UserService>();
       final userCredentials = userService.userCredentials.value;
 

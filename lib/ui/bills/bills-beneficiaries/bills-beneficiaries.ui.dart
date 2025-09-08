@@ -104,48 +104,7 @@ class _BillsBeneficiariesState extends State<BillsBeneficiaries> {
                               c: () => model.deleteAirtimeAndDataBeneficiary(
                                   id: item.sId, pop: false),
                             );
-                            //   GestureDetector(
-                            //   behavior: HitTestBehavior.opaque,
-                            //   onTap: () => Navigator.pop(context, item),
-                            //   child: Container(
-                            //     margin: EdgeInsets.symmetric(vertical: 16.h),
-                            //     child: Row(
-                            //       crossAxisAlignment: CrossAxisAlignment.center,
-                            //       children: [
-                            //         UserNameWidget(
-                            //           textColor: AppColors.moderateBlue,
-                            //           userFullName: "${item.name} ",
-                            //           radius: 24,
-                            //         ),
-                            //         16.sbW,
-                            //         Expanded(
-                            //           child: Column(
-                            //             crossAxisAlignment:
-                            //                 CrossAxisAlignment.start,
-                            //             children: [
-                            //               Text(
-                            //                 "${item.name} ",
-                            //                 style: GoogleFonts.plusJakartaSans(
-                            //                     color: AppColors.bgContrast,
-                            //                     fontWeight: FontWeight.w400,
-                            //                     fontSize: 16.sp),
-                            //               ),
-                            //               10.sbH,
-                            //               Text(
-                            //                 "${item.phoneNumber} - ${item.provider?.toUpperCase()}",
-                            //                 style: GoogleFonts.plusJakartaSans(
-                            //                     color: AppColors.textLight,
-                            //                     fontWeight: FontWeight.w400,
-                            //                     fontSize: 16.sp),
-                            //                 textAlign: TextAlign.left,
-                            //               ),
-                            //             ],
-                            //           ),
-                            //         ),
-                            //       ],
-                            //     ),
-                            //   ),
-                            // );
+                          
                           })
                       : (model.isQueryingUser)
                           ? SizedBox(

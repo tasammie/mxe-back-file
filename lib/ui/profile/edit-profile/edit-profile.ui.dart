@@ -171,11 +171,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
                     ValueListenableBuilder<File>(
                       valueListenable: model.imageFile,
                       builder: (context, file, _) {
-                        // debugPrint("Current first name in controller: ${model.firstNameController.text}");
-                        // debugPrint("Current last name in controller: ${model.lastNameController.text}");
-                        // debugPrint("Original first name: ${model.userService.userCredentials.value.firstName}");
-                        // debugPrint("Original last name: ${model.userService.userCredentials.value.lastName}");
-
+                      
                         return UiButton(
                           text: "Continue",
                           onPressed: () {
@@ -190,9 +186,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
                             final isUploadingPhoto =
                                 file.path.isNotNullNorEmpty;
 
-                            // debugPrint("Is editing names: $isEditingFirstOrLastName");
-                            // debugPrint("Is uploading photo: $isUploadingPhoto");
-
+                          
                             if (!isEditingFirstOrLastName &&
                                 !isUploadingPhoto) {
                               showCustomToast("No changes made");
@@ -205,8 +199,7 @@ class _EditProfilePageState extends State<EditProfilePage> {
                             }
 
                             if (isEditingFirstOrLastName) {
-                              // debugPrint("Submitting first name: ${model.firstNameController.text}");
-                              // debugPrint("Submitting last name: ${model.lastNameController.text}");
+                           
                               model.submitEditProfileChanges();
                             }
                           },

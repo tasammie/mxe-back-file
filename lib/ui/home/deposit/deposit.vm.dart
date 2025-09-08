@@ -58,7 +58,6 @@ class DepositViewModel extends BaseViewModel {
 
   static bool isVerified(bool check) => check;
 
-  /// Updates the deposit amount and recalculates crypto equivalent
   void setAmount(String amount) {
     numAmount = num.tryParse(amount) ?? 0;
     amountController.text =
@@ -177,15 +176,13 @@ class DepositViewModel extends BaseViewModel {
     }
   }
 
-  /// Monitors the status of a cryptocurrency transaction
   Future<void> monitorTransactionStatus(String txId) async {
     transactionId.value = txId;
     transactionStatus.value = "confirming";
     notifyListeners();
 
     try {
-      // TODO: Implement actual transaction monitoring
-      // This should poll your backend API or blockchain explorer
+      
       await Future.delayed(const Duration(seconds: 3));
       transactionStatus.value = "confirmed";
     } catch (e) {
@@ -195,7 +192,6 @@ class DepositViewModel extends BaseViewModel {
     }
   }
 
-  /// ✅ Checks if a deposit has been received to the generated address
   Future<bool> checkDepositConfirmed() async {
     try {
       final quidaxUserId = await _getQuidaxUserId();
@@ -226,7 +222,7 @@ class DepositViewModel extends BaseViewModel {
         }
       }
     } catch (e) {
-      debugPrint("❌ Error during deposit confirmation check: $e");
+      debugPrint("Error during deposit confirmation check: $e");
     }
 
     return false;

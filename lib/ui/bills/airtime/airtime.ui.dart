@@ -221,34 +221,7 @@ class _BuyAirtimePageState extends State<BuyAirtimePage> {
                           ],
                         ),
                       ),
-                      // ValueListenableBuilder(
-                      //   valueListenable: model.saveBeneficiary,
-                      //   builder: (context, save, _) => Row(
-                      //     children: [
-                      //       Checkbox(
-                      //         visualDensity: const VisualDensity(
-                      //             horizontal: -4, vertical: -4),
-                      //         value: save,
-                      //         onChanged: (v) => {
-                      //           model.saveBeneficiary.value = v!,
-                      //           model.refresh()
-                      //         },
-                      //         shape: RoundedRectangleBorder(
-                      //           borderRadius: BorderRadius.circular(
-                      //               4.0), // Adjust the radius as needed
-                      //         ),
-                      //       ),
-                      //       12.sbW,
-                      //       AutoSizeText(
-                      //         "Save as Beneficiary",
-                      //         style: GoogleFonts.plusJakartaSans(
-                      //             fontWeight: FontWeight.w400,
-                      //             fontSize: 16.sp,
-                      //             color: AppColors.bgContrast),
-                      //       ),
-                      //     ],
-                      //   ),
-                      // ),
+                    
 
                       20.sbH,
                       Row(

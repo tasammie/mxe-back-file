@@ -40,54 +40,19 @@ class CryptoWalletViewModel extends BaseViewModel {
   bool _isInitialized = false;
   bool _isRefreshing = false;
 
-  // void init() {
-  //   show.value =
-  //       userService.userCredentials.value.displayWalletBalance ?? false;
-
-  //   // 🚀 FIX: Only load if not already initialized
-  //   if (!_isInitialized) {
-  //     loadCachedDataFirst(); // Load cached data immediately for fast UI
-  //     loadFreshDataInBackground(); // Then load fresh data in background
-  //     _isInitialized = true;
-  //   } else {
-  //     // Just notify listeners if already initialized
-  //     notifyListeners();
-  //   }
-  // }
-
-  // In your CryptoWalletViewModel, replace the init() method with this:
-
-  // void init() {
-  //   show.value =
-  //       userService.userCredentials.value.displayWalletBalance ?? false;
-
-  //   // Only load if not already initialized
-  //   if (!_isInitialized) {
-  //     loadCachedDataFirst(); // Load cached data immediately for fast UI
-
-  //     // Use Future.microtask to avoid setState during build
-  //     Future.microtask(() async {
-  //       await loadFreshDataInBackground(); // Then load fresh data in background
-  //       _isInitialized = true;
-  //     });
-  //   }
-  //   // DON'T call notifyListeners() here - it causes setState during build
-  // } 
+ 
 
   void init() {
   show.value = userService.userCredentials.value.displayWalletBalance ?? false;
 
-  // Only load if not already initialized
   if (!_isInitialized) {
     loadCachedDataFirst(); // Load cached data immediately for fast UI
     
-    // Use Future.microtask to avoid setState during build
     Future.microtask(() async {
       await loadFreshDataInBackground(); // Then load fresh data in background
       _isInitialized = true;
     });
   }
-  // DON'T call notifyListeners() here - it causes setState during build
 }
 
   @override
@@ -100,40 +65,34 @@ class CryptoWalletViewModel extends BaseViewModel {
     super.dispose();
   }
 
-  // 🚀 FIX: Load cached data first for instant UI
 
   void loadCachedDataFirst() {
     try {
-      debugPrint("🔍 CACHE: Loading cached data");
 
       // Load cached market prices
       marketPrices =
           List<Map<String, dynamic>>.from(_cache.get('marketPrices') ?? []);
-      debugPrint("🔍 CACHE: Loaded ${marketPrices.length} market prices");
 
       // Load cached wallet data if available
       final cachedWallets = _cache.get('user_wallets');
       if (cachedWallets != null) {
-        debugPrint("🔍 CACHE: Found cached wallets: $cachedWallets");
         _processWalletData(cachedWallets as List<dynamic>);
       } else {
-        debugPrint("🔍 CACHE: No cached wallets found");
       }
 
       // Load cached transactions if available
       final cachedTransactions = _cache.getCachedTransactionHistory();
       if (cachedTransactions != null) {
-        debugPrint(
-            "🔍 CACHE: Found ${cachedTransactions.length} cached transactions");
+        // debugPrint(
+        //     " CACHE: Found ${cachedTransactions.length} cached transactions");
         _processTransactions(cachedTransactions);
       } else {
-        debugPrint("🔍 CACHE: No cached transactions found");
       }
 
       debugPrint("⚡ Loaded cached wallet data instantly");
       notifyListeners();
     } catch (e) {
-      debugPrint("⚠️ Cache loading error: $e");
+      debugPrint(" Cache loading error: $e");
     }
   }
 
@@ -148,7 +107,6 @@ class CryptoWalletViewModel extends BaseViewModel {
         futures.add(_refreshMarketPrices());
       }
 
-      // 🚨 FIX: Always fetch wallets if we don't have them
       if (!_cache.isCacheDataValid('user_wallets') || wallets.isEmpty) {
         futures.add(_refreshWalletData());
       }
@@ -162,7 +120,7 @@ class CryptoWalletViewModel extends BaseViewModel {
         notifyListeners();
       }
     } catch (e) {
-      debugPrint("⚠️ Background refresh error: $e");
+      debugPrint("Background refresh error: $e");
     } finally {
       _isRefreshing = false;
     }
@@ -172,9 +130,9 @@ class CryptoWalletViewModel extends BaseViewModel {
     try {
       marketPrices = await _cryptoApi.fetchMarketPricesAndCoin(limit: 50);
       _cache.set('marketPrices', marketPrices, ttl: Duration(minutes: 2));
-      debugPrint("🔄 Refreshed market prices");
+      debugPrint("Refreshed market prices");
     } catch (e) {
-      debugPrint("⚠️ Market prices refresh failed: $e");
+      debugPrint(" Market prices refresh failed: $e");
     }
   }
 
@@ -187,7 +145,7 @@ class CryptoWalletViewModel extends BaseViewModel {
         debugPrint("🔄 Refreshed wallet data");
       }
     } catch (e) {
-      debugPrint("⚠️ Wallet refresh failed: $e");
+      debugPrint(" Wallet refresh failed: $e");
     }
   }
 
@@ -199,9 +157,9 @@ class CryptoWalletViewModel extends BaseViewModel {
       final transactions = await _cryptoApi.fetchUserTransactions(userId);
       _cache.cacheTransactionHistory(transactions);
       _processTransactions(transactions);
-      debugPrint("🔄 Refreshed transactions");
+      debugPrint("Refreshed transactions");
     } catch (e) {
-      debugPrint("⚠️ Transactions refresh failed: $e");
+      debugPrint(" Transactions refresh failed: $e");
       // Don't fail completely if transactions fail
       allTransactions = [];
       pendingTransactions = [];
@@ -235,7 +193,7 @@ class CryptoWalletViewModel extends BaseViewModel {
               ))
           .toList();
     } catch (e) {
-      debugPrint("⚠️ Wallet processing error: $e");
+      debugPrint(" Wallet processing error: $e");
     }
   }
 
@@ -284,7 +242,7 @@ class CryptoWalletViewModel extends BaseViewModel {
       }
     } catch (e) {
       rateError.value = "Failed to load rate";
-      debugPrint("❌ Rate fetch error: $e");
+      debugPrint(" Rate fetch error: $e");
     } finally {
       isLoadingRate.value = false;
       notifyListeners();
@@ -339,7 +297,7 @@ class CryptoWalletViewModel extends BaseViewModel {
         _processChartData(data);
       }
     } catch (e) {
-      debugPrint("⚠️ Chart data error: $e");
+      debugPrint(" Chart data error: $e");
     }
   }
 
@@ -358,7 +316,7 @@ class CryptoWalletViewModel extends BaseViewModel {
           marketCap: (dataPoint["marketCap"] as num?)?.toDouble() ?? 0,
         ));
       } catch (e) {
-        debugPrint("⚠️ Chart data point error: $e");
+        debugPrint(" Chart data point error: $e");
       }
     }
     notifyListeners();
@@ -368,7 +326,7 @@ class CryptoWalletViewModel extends BaseViewModel {
     try {
       return await _cryptoApi.fetchMarketStats(market);
     } catch (e) {
-      debugPrint("⚠️ Market stats error: $e");
+      debugPrint(" Market stats error: $e");
       return {};
     }
   }
@@ -386,7 +344,7 @@ class CryptoWalletViewModel extends BaseViewModel {
 
       return walletResponse.data as List<dynamic>;
     } catch (e) {
-      debugPrint("⚠️ Wallet API error: $e");
+      debugPrint("Wallet API error: $e");
       return null;
     }
   }

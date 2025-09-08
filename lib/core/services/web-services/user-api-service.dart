@@ -124,24 +124,12 @@ class UserApiService {
       Response response =
           await connect().patch(ApiRoutes.updateUser(userId), data: user);
 
-      // debugPrint('Response status code: ${response.statusCode}');
-      // debugPrint('Response data type: ${response.data.runtimeType}');
-      // debugPrint('api res:::::::::::: ${response.data}');
-
-      // Parse response using the fixed parser
       final parser = ResModelParser(response.data);
       final result = await parser.parseInBackground();
 
-      // debugPrint('Parsed result: $result');
-      // debugPrint('Result success: ${result.success}');
-      // debugPrint('Result message: ${result.message}');
-
       return result;
     } on DioError catch (e) {
-      // debugPrint('DioError in updateUser: ${e.message}');
-      // debugPrint('DioError response: ${e.response?.data}');
-
-      // Handle DioError response
+   
       if (e.response?.data != null) {
         try {
           final parser = ResModelParser(e.response!.data);
@@ -261,10 +249,7 @@ class UserApiService {
     required String requestId,
     required String response, // "accept" or "decline"
   }) async {
-    debugPrint("📤 API REQUEST: respondToFundRequest");
-    debugPrint("📤 Request ID: $requestId");
-    debugPrint("📤 Response: $response");
-    debugPrint("📤 Endpoint: ${ApiRoutes.postFundRequest}");
+  
 
     try {
       // Get userId - you might need to import AuthenticationRepository
@@ -288,9 +273,7 @@ class UserApiService {
         data: requestData,
       );
 
-      debugPrint("📥 API Response received:");
-      debugPrint("📥 Status Code: ${apiResponse.statusCode}");
-      debugPrint("📥 Response Data: ${apiResponse.data}");
+    
 
       final parser = ResModelParser(apiResponse.data);
       return await parser.parseInBackground();
@@ -305,73 +288,6 @@ class UserApiService {
       return ResModel(message: e.toString(), statusCode: 400);
     }
   }
-
-  // Future<ResModel> respondToFundRequest({
-  //   required String requestId,
-  //   required String response,
-  // }) async {
-  //   debugPrint("📤 API REQUEST: respondToFundRequest");
-  //   debugPrint("📤 Request ID: $requestId");
-  //   debugPrint("📤 Response: $response");
-  //   debugPrint("📤 Endpoint: ${ApiRoutes.postFundRequest}");
-
-  //   try {
-  //     Map<String, dynamic> requestData = {
-  //       "requestId": requestId,
-  //       "response": response,
-  //     };
-
-  //     debugPrint("📤 Request body: $requestData");
-
-  //     Response apiResponse = await connect().post(
-  //       ApiRoutes.postFundRequest,
-  //       data: requestData,
-  //     );
-
-  //     debugPrint("📥 API Response received:");
-  //     debugPrint("📥 Status Code: ${apiResponse.statusCode}");
-  //     debugPrint("📥 Response Data: ${apiResponse.data}");
-
-  //     final parser = ResModelParser(apiResponse.data);
-  //     return await parser.parseInBackground();
-  //   } on DioError catch (e) {
-  //     debugPrint("❌ DioError: ${e.message}");
-  //     debugPrint("❌ Response: ${e.response?.data}");
-  //     return resModelFromJson(
-  //       e.response?.data ?? getErrorFromDio(e),
-  //     );
-  //   } catch (e) {
-  //     debugPrint("💥 Exception: $e");
-  //     return ResModel(message: e.toString(), statusCode: 400);
-  //   }
-  // }
-
-  // Future<ResModel> respondToFundRequest({
-  //   required String requestId,
-  //   required String response, // "accept" or "decline"
-  // }) async {
-  //   try {
-  //     Map<String, dynamic> requestData = {
-  //       "requestId": requestId,
-  //       "response": response, // "accept" or "decline"
-  //     };
-
-  //     Response apiResponse = await connect().post(
-  //       ApiRoutes.postFundRequest, // "/requestsfund/respond"
-  //       data: requestData,
-  //     );
-
-  //     debugPrint("Fund request response API: ${apiResponse.data}");
-  //     final parser = ResModelParser(apiResponse.data);
-  //     return await parser.parseInBackground();
-  //   } on DioError catch (e) {
-  //     return resModelFromJson(
-  //       e.response?.data ?? getErrorFromDio(e),
-  //     );
-  //   } catch (e) {
-  //     return ResModel(message: e.toString(), statusCode: 400);
-  //   }
-  // }
 
   Future getNotificationById({required String? id}) async {
     try {
@@ -407,23 +323,4 @@ class UserApiService {
     }
   }
 
-  // Future deleteUserAccount({
-  //   required String? phoneNumber,
-
-  // }) async {
-  //   try {
-  //     Response response = await connect().post(ApiRoutes.deleteUser,
-  //         data: {"phoneNumber": phoneNumber});
-  //     debugPrint(response.data);
-  //     final parser = ResModelParser(response.data);
-  //     return await parser.parseInBackground();
-  //     // return resModelFromJson(response.data);
-  //   } on DioError catch (e) {
-  //     return resModelFromJson(
-  //       e.response?.data ?? getErrorFromDio(e),
-  //     );
-  //   } catch (e) {
-  //     return ResModel(message: e.toString(), statusCode: 400);
-  //   }
-  // }
 }

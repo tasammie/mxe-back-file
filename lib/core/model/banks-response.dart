@@ -23,7 +23,7 @@ class BankModel {
 
 
 class BankAccountDetails {
-  final BankModel bank;           // ✅ Use your existing BankModel
+  final BankModel bank;           
   final String accountNumber;
   final String accountName;
 

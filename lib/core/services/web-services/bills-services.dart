@@ -501,32 +501,6 @@ class BillsApiService {
     }
   }
 
-// Future<ResModel> verifyElectricityMeter({
-//   required String meterNumber,
-//   required String providerId,
-//   required String amount,
-
-// }) async {
-//   try {
-//     Response response = await connect().post(
-//       ApiRoutes.verifyElectricityMeter,
-//       data: {
-//         'meterNumber': meterNumber,
-//         'providerId': providerId,
-//         'amount': amount,
-//       },
-//     );
-//     debugPrint('verify electricity meter response: ${response.data}');
-//     final parser = ResModelParser(response.data);
-//     return await parser.parseInBackground();
-//   } on DioError catch (e) {
-//     return resModelFromJson(
-//       e.response?.data ?? getErrorFromDio(e),
-//     );
-//   } catch (e) {
-//     return ResModel(message: e.toString(), statusCode: 400);
-//   }
-// }
 
   Future<ResModel> purchaseElectricity(
       ElectricityPurchaseRequest request) async {

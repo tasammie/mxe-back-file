@@ -55,14 +55,7 @@ class _ReviewAirtimePageState extends State<ReviewAirtimePage> {
                 ),
               ),
 
-              // Center(
-              //     child: SvgPicture.asset(
-              //       model.network.value.image.toString().svg,
-              //       width: 85.w,
-              //       height: 85.h,
-              //       fit: BoxFit.fill,
-              //     ),
-              //     ),
+           
               24.sbH,
               Center(
                 child: AutoSizeText(

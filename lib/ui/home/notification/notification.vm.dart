@@ -62,19 +62,16 @@ class NotificationsViewModel extends BaseViewModel {
     }
   }
 
-  // Accept fund request with PIN flow
   acceptFundRequest(
       BuildContext context, NotificationModel notification) async {
-    debugPrint(
-        "🎯 ACCEPT: Starting accept request for ID: ${notification.sId}");
+   
     _showPinBottomSheet(context, notification, 'accept');
   }
 
   // Decline fund request with PIN flow
   declineFundRequest(
       BuildContext context, NotificationModel notification) async {
-    debugPrint(
-        "🎯 DECLINE: Starting decline request for ID: ${notification.sId}");
+   
     _showPinBottomSheet(context, notification, 'decline');
   }
 
@@ -94,46 +91,36 @@ class NotificationsViewModel extends BaseViewModel {
   // ADD THIS NEW METHOD: Find matching fund request ID
   Future<String?> _getFundRequestId(NotificationModel notification) async {
     try {
-      debugPrint(
-          "🔍 Finding fund request ID for notification: ${notification.sId}");
-      debugPrint("🔍 Notification amount: ${notification.amount}");
+     
 
       ResModel res = await transactionApi.requestFundsHistory();
 
       if (res.success ?? false && res.data != null) {
         List<dynamic> requests = res.data;
-        debugPrint("🔍 Found ${requests.length} fund requests");
 
         String? userId = await getIt<AuthenticationRepository>().getUserId();
 
-        // FIXED: Look for requests where YOU are the SENDER (can accept/decline)
         for (var request in requests) {
           if (request['amount'] == notification.amount &&
               request['status'] == 'PENDING' &&
               request['senderId'] == userId) {
-            // ← CHANGED: senderId instead of receiverId
 
-            debugPrint("✅ Matched request ID: ${request['_id']}");
             return request['_id'];
           }
         }
 
-        debugPrint("❌ No matching fund request found");
         return null;
       }
 
       return null;
     } catch (e) {
-      debugPrint("💥 Error finding fund request ID: $e");
       return null;
     }
   }
 
   // UPDATED: API call to respond to fund request
   _respondToFundRequest(NotificationModel notification, String response) async {
-    debugPrint("🔄 API CALL: Responding to fund request...");
-    debugPrint("🔄 Notification ID: ${notification.sId}");
-    debugPrint("🔄 Response: $response");
+  
 
     dropKeyboard();
     startLoader();
@@ -155,12 +142,7 @@ class NotificationsViewModel extends BaseViewModel {
         response: response,
       );
 
-      debugPrint("✅ API Response received:");
-      debugPrint("✅ Success: ${result.success}");
-      debugPrint("✅ Message: ${result.message}");
-      debugPrint("✅ Status Code: ${result.statusCode}");
-      debugPrint("✅ Data: ${result.data}");
-
+ 
       bool isSuccess = result.success == true ||
           result.message?.contains("completed") == true ||
           result.message?.contains("declined") == true;

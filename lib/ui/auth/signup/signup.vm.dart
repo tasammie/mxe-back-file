@@ -352,7 +352,6 @@ class SignupViewModel extends BaseViewModel {
   Future<void> signInWithGoogle() async {
     try {
       startLoader();
-      debugPrint("🔵 Starting Google Sign-In flow");
 
       final socialData = await _socialAuthService.signInWithGoogle();
 
@@ -361,7 +360,6 @@ class SignupViewModel extends BaseViewModel {
         return; // User cancelled
       }
 
-      debugPrint("🌐 Sending Google data to backend");
 
       final ResModel response = await authApi.socialSignIn(
         thirdPartyUserId: socialData['firebaseToken'],
@@ -374,7 +372,6 @@ class SignupViewModel extends BaseViewModel {
       stopLoader();
 
       if (response.isSuccess) {
-        debugPrint("✅ Google Sign-In successful");
         // Check if this is a new user or existing user
         final isNewUser = response.data['isNewUser'] ?? false;
 
@@ -399,7 +396,6 @@ class SignupViewModel extends BaseViewModel {
   Future<void> signInWithApple() async {
     try {
       startLoader();
-      debugPrint("🍎 Starting Apple Sign-In flow");
 
       final socialData = await _socialAuthService.signInWithApple();
 
@@ -408,20 +404,18 @@ class SignupViewModel extends BaseViewModel {
         return; // User cancelled
       }
 
-      debugPrint("🌐 Sending Apple data to backend");
 
       final ResModel response = await authApi.socialSignIn(
         thirdPartyUserId: socialData['firebaseToken'],
         provider: (socialData['provider'] as String).toUpperCase(),
         email: socialData['email'],
         profileImageUrl: socialData['photoURL'],
-        phoneNumber: null, // Apple doesn't provide phone number
+        phoneNumber: null, 
       );
 
       stopLoader();
 
       if (response.isSuccess) {
-        debugPrint("✅ Apple Sign-In successful");
         final isNewUser = response.data['isNewUser'] ?? false;
 
         if (isNewUser) {

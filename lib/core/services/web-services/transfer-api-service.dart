@@ -60,29 +60,6 @@ class TransferApiService {
     }
   }
 
-  // Future withdrawMoneyWithMxeTag(
-  //     {required MxeTagWithdrawalRequest? request}) async {
-  //   try {
-  //     Response response = await connect()
-  //         .post(ApiRoutes.withdrawWithMxeTag, data: request?.toJson());
-  //     debugPrint(response.data);
-  //     final parser = ResModelParser(response.data);
-  //     return await parser.parseInBackground();
-  //   } on DioError catch (e) {
-  //     // Handle 403 token expiration specifically
-  //     if (e.response?.statusCode == 403) {
-  //       debugPrint('Token expired - 403 error');
-  //       // Use the same parsing method as other errors
-  //       return resModelFromJson(e.response?.data ?? getErrorFromDio(e));
-  //     }
-
-  //     return resModelFromJson(
-  //       e.response?.data ?? getErrorFromDio(e),
-  //     );
-  //   } catch (e) {
-  //     return ResModel(message: e.toString(), statusCode: 400);
-  //   }
-  // }
   Future withdrawMoneyWithMxeTag(
       {required MxeTagWithdrawalRequest? request}) async {
     try {

@@ -35,29 +35,6 @@ class NText extends StatelessWidget {
       ),
     );
 
-    //   Row(
-    //   mainAxisSize: MainAxisSize.min,
-    //   children: [
-    //     Text(
-    //       nairaCurrency.currencySymbol,
-    //       style: TextStyle(
-    //         fontFamily: "nunito",
-    //         fontSize: fontSize,
-    //         fontWeight: fontWeight,
-    //         color: color,
-    //       ),
-    //       textAlign: align,
-    //     ),
-    //     Text(
-    //       splitAmount[1],
-    //       style: TextStyle(
-    //         fontSize: fontSize,
-    //         fontWeight: fontWeight,
-    //         color: color,
-    //       ),
-    //       textAlign: align,
-    //     ),
-    //   ],
-    // );
+    
   }
 }

@@ -36,15 +36,8 @@ class ProfileViewModel extends BaseViewModel {
     // Get current user data
     final currentUser = userService.userCredentials.value;
 
-    // debugPrint("Current user first name: ${currentUser.firstName}");
-    // debugPrint("Current user last name: ${currentUser.lastName}");
-
-    // Initialize controllers with current values
     firstNameController.text = currentUser.firstName ?? "";
     lastNameController.text = currentUser.lastName ?? "";
-
-    // debugPrint(
-    //     "Controllers initialized - firstName: ${firstNameController.text}, lastName: ${lastNameController.text}");
   }
 
   init() {
@@ -86,10 +79,6 @@ class ProfileViewModel extends BaseViewModel {
       final firstName = firstNameController.text.trim();
       final lastName = lastNameController.text.trim();
 
-      // debugPrint("Submitting profile changes:");
-      // debugPrint("First Name: $firstName");
-      // debugPrint("Last Name: $lastName");
-
       if (firstName.isEmpty || lastName.isEmpty) {
         showCustomToast("First and Last name cannot be empty");
         stopLoader();
@@ -102,25 +91,19 @@ class ProfileViewModel extends BaseViewModel {
       final currentLastName = userService.userCredentials.value.lastName ?? "";
 
       if (firstName == currentFirstName && lastName == currentLastName) {
-        // debugPrint("No changes detected in names, skipping API call");
         stopLoader();
         showCustomToast("No changes to update");
         return;
       }
 
-      // debugPrint("Making API call to update profile");
 
       final res = await userApi.updateUser(user: {
         "firstName": firstName,
         "lastName": lastName,
       });
 
-      // debugPrint("Update API response - success: ${res.success}");
-      // debugPrint("Update API response - message: ${res.message}");
-
       if (res.isSuccess) {
-        // Refresh user data
-        // debugPrint("Profile updated, refreshing user details");
+       
         await userApi.getUserDetails();
 
         stopLoader();
@@ -245,27 +228,5 @@ class ProfileViewModel extends BaseViewModel {
     }
   }
 
-  // Future<void> deleteAccount() async {
-  //   dropKeyboard();
-  //   startLoader();
 
-  //   try {
-  //     ResModel res = await userApi.deleteUserAccount(
-  //       phoneNumber: userService.userCredentials.value.phoneNumber,
-  //     );
-  //     if (res.success ?? false) {
-  //       // Clear all user data and navigate to login
-  //       await logout();
-  //       navigationService.navigateToAndRemoveUntil(Routes.phoneAuthPage);
-  //       showCustomToast("Account deleted successfully", success: true);
-  //     } else {
-  //       stopLoader();
-  //       showCustomToast(res.message!);
-  //     }
-  //   } catch (e) {
-  //     debugPrint("Error deleting account: $e");
-  //     stopLoader();
-  //     showCustomToast(genericErrorMessage);
-  //   }
-  // }
 }

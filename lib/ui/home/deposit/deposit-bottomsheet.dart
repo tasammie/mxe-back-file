@@ -234,10 +234,7 @@ class _FundTypeBottomSheetState extends State<FundTypeBottomSheet> {
     }
   }
 
-  /// ✅ API call function
-  // Future<ResModel> fetchUserDetails() async {
-  //   return await getIt<UserApiService>().getUserDetails();
-  // }
+ 
 }
 
 showFundTypeBottomSheet(BuildContext context,

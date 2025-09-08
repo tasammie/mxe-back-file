@@ -25,7 +25,6 @@ class BioMetricsService {
       return _canAuthenticateWithBiometrics;
     }
 
-    debugPrint('🔐 Checking biometric support...');
 
     try {
       // Check device support and available biometrics
@@ -36,12 +35,10 @@ class BioMetricsService {
       _canAuthenticateWithBiometrics = canCheckBiometrics && isSupported;
       _isChecked = true;
 
-      debugPrint('✅ Biometric support: $_canAuthenticateWithBiometrics');
-      debugPrint('📱 Available biometrics: $_availableBiometrics');
+     
 
       return _canAuthenticateWithBiometrics;
     } catch (e) {
-      debugPrint('❌ Biometric check error: $e');
       _canAuthenticateWithBiometrics = false;
       _isChecked = true;
       return false;
@@ -94,7 +91,6 @@ class BioMetricsService {
     try {
       final reasonText = reason ?? 'Please authenticate to continue';
 
-      debugPrint('🔐 Starting biometric authentication...');
 
       final didAuthenticate = await _auth.authenticate(
         localizedReason: reasonText,

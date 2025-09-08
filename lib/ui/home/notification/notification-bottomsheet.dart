@@ -211,12 +211,10 @@ class NotificationBottomSheet extends StatelessWidget {
 
   // UPDATED METHODS TO PASS CONTEXT TO VIEWMODEL
   void _acceptRequest(BuildContext context, NotificationModel notification) {
-    debugPrint("🔥 BUTTON TAPPED: Accept button pressed!");
-    debugPrint("🔥 ViewModel: ${viewModel != null ? 'Available' : 'NULL'}");
+   
     Navigator.pop(context);
 
     if (viewModel != null) {
-      debugPrint("🔥 Calling viewModel.acceptFundRequest()");
       viewModel?.acceptFundRequest(context, notification); // Pass context here
     } else {
       debugPrint("❌ ERROR: ViewModel is null!");
@@ -224,12 +222,10 @@ class NotificationBottomSheet extends StatelessWidget {
   }
 
   void _declineRequest(BuildContext context, NotificationModel notification) {
-    debugPrint("🔥 BUTTON TAPPED: Decline button pressed!");
-    debugPrint("🔥 ViewModel: ${viewModel != null ? 'Available' : 'NULL'}");
+ 
     Navigator.pop(context);
 
     if (viewModel != null) {
-      debugPrint("🔥 Calling viewModel.declineFundRequest()");
       viewModel?.declineFundRequest(context, notification); // Pass context here
     } else {
       debugPrint("❌ ERROR: ViewModel is null!");
@@ -241,8 +237,7 @@ class NotificationBottomSheet extends StatelessWidget {
 showNotificationBottomSheet(
     BuildContext context, NotificationModel notificationModel,
     {NotificationsViewModel? viewModel}) {
-  debugPrint(
-      "🔥 BOTTOM SHEET: Opening with viewModel: ${viewModel != null ? 'Available' : 'NULL'}");
+ 
 
   showModalBottomSheet(
       enableDrag: true,

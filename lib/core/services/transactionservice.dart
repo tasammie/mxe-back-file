@@ -43,18 +43,14 @@ class TransactionService extends ChangeNotifier {
     notifyListeners();
 
     try {
-      debugPrint("🔍 Fetching transactions for userId: $userId");
 
       final transactions = await cryptoMarketApi.fetchUserTransactions(userId);
 
-      debugPrint("📦 Transactions received: ${transactions.length}");
 
       allTransactions = transactions;
       categorizeTransactions();
 
-      debugPrint("⏳ Processing: $pendingCount");
-      debugPrint("✅ Done: $completedCount");
-      debugPrint("❌ Rejected: $rejectedCount");
+   
 
       if (transactions.isNotEmpty) {
         final statusValues = transactions.map((t) => t['status']).toSet();

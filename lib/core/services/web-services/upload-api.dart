@@ -30,9 +30,7 @@ class UploadApiService {
         throw Exception("Authentication token is missing..");
       }
 
-      // Log upload details
-      // debugPrint("Uploading file with token: $token");
-      // debugPrint("Sending FormData to: ${ApiRoutes.uploadFiles}");
+    
 
       final response = await connect().post(
         ApiRoutes.uploadFiles,
@@ -52,9 +50,7 @@ class UploadApiService {
         },
       );
 
-      // debugPrint("Response status: ${response.statusCode}");
-      // debugPrint("Response data type: ${response.data.runtimeType}");
-
+    
       if (response.data == null) {
         throw Exception("Server returned null response");
       }
@@ -139,10 +135,7 @@ Future<FormData> getFormData({required String filePath}) async {
   // Get file mime type correctly
   final mimeType = getMimeType(file.path) ?? MediaType('application', 'octet-stream');
 
-  // debugPrint("Creating FormData with file: ${file.path}");
-  // debugPrint("File size: ${await file.length()} bytes");
-  // debugPrint("MIME type: $mimeType");
-
+ 
   return FormData.fromMap({
     'files[]': await MultipartFile.fromFile(
       file.path,

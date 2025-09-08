@@ -112,31 +112,6 @@ class CryptoWalletUIHelper {
     );
   }
 
-  // static Future<void> executeSwap({
-  //   required BuildContext context,
-  //   required CryptoWalletViewModel model,
-  //   required double amount,
-  //   required String symbol,
-  //   required VoidCallback onSuccess,
-  // }) async {
-  //   try {
-  //     await model.swapCrypto(
-  //       amount: amount,
-  //       currency: symbol.toLowerCase(),
-  //       userId: model.userService.userCredentials.value.quidaxUserId ?? "",
-  //       accountName: "User Name",
-  //       bankName: "User Bank",
-  //       accountNumber: "1234567890",
-  //       beneficiaryBankCode: "123456",
-  //       refundAddress: "",
-  //     );
-
-  //     onSuccess();
-  //   } catch (e) {
-  //     ScaffoldMessenger.of(context)
-  //         .showSnackBar(SnackBar(content: Text("Error processing swap: $e")));
-  //   }
-  // }
 
   static Widget buildMarketWatchlist(BuildContext context, CryptoMarketViewModel model) {
     return Column(

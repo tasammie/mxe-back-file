@@ -12,14 +12,6 @@ class CryptoHomeViewModel extends BaseViewModel {
     notifyListeners();
   }
 
-  // User user = User();
-  // final TextEditingController airtime = TextEditingController();
-  // final TextEditingController data = TextEditingController();
-
-  // void refresh() {
-  //   user = userService.userCredentials.value;
-  //   notifyListeners();
-  // }
 
   int pageIndex = 0;
 

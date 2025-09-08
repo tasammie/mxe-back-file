@@ -132,29 +132,6 @@ class BillService {
   }
 }
 
-// class BillService {
-//   final String id;
-//   final String name;
-//   final String displayName;
-//   final String code;
-
-//   BillService({
-//     required this.id,
-//     required this.name,
-//     required this.displayName,
-//     required this.code,
-//   });
-
-//   factory BillService.fromJson(Map<String, dynamic> json) {
-//     return BillService(
-//       id: json['code'] ??
-//           '', // Use 'code' as the id since API doesn't provide 'id'
-//       name: json['name'] ?? '',
-//       displayName: json['displayName'] ?? '',
-//       code: json['code'] ?? '',
-//     );
-//   }
-// }
 
 class DataPlan {
   final int serviceId;

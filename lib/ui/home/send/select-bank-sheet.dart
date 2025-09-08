@@ -261,34 +261,3 @@ void selectBankBottomSheet(
     ),
   );
 }
-
-// void selectBankBottomSheet(
-//   BuildContext context, {
-//   Function(BankModel)? onTap,
-//   BankModel? old,
-//   required ValueNotifier<List<BankModel>> banksList,
-// }) {
-//   // print("this is the number of banks:::: ${BankList.values.toList().length}");
-//   // print("this is the list of banks:::::::::${banksList.value}");
-
-//   showModalBottomSheet(
-//     enableDrag: true,
-//     isDismissible: true,
-//     context: context,
-//     isScrollControlled: true,
-//     backgroundColor: Colors.transparent,
-//     builder: (context) {
-//       return ValueListenableBuilder<List<BankModel>>(
-//         valueListenable: banksList,
-//         builder: (context, list, _) {
-//           debugPrint("Rendering Banks: ${list.length}");
-//           return SelectBankListBottomSheet(
-//             onTap: onTap,
-//             old: old,
-//             list: list,
-//           );
-//         },
-//       );
-//     },
-//   );
-// }

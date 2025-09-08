@@ -1,5 +1,3 @@
-
-
 import 'dart:math';
 import 'dart:ui';
 import 'package:auto_size_text/auto_size_text.dart';
@@ -54,8 +52,15 @@ class _CardPageState extends State<CardPage> {
         (appCache.cardModel?.value?.cardNumber?.isNotEmpty ?? false);
   }
 
+  bool _hasVirtualAccount() {
+    // Check if user has virtual account but no card
+    // Note: This would need to be implemented based on your user model structure
+    return false; // Placeholder - implement based on your user data structure
+  }
+
   Future<void> _initializeCardData(CardViewModel model) async {
     final hasExistingCard = appCache.cachedCardId?.isNotEmpty ?? false;
+    final hasVirtualAccount = _hasVirtualAccount();
 
     if (hasExistingCard) {
       await Future.wait([
@@ -63,9 +68,16 @@ class _CardPageState extends State<CardPage> {
         model.getCardTransactionHistory(),
       ]);
     } else {
+      // Try to get card details even if no cached card ID
       await model.getUserCardDetails(null);
+
+      // If we still don't have a card after trying to fetch,
+      // and user has virtual account, show create card option
       if (appCache.cardModel?.value != null) {
         await model.getCardTransactionHistory();
+      } else if (hasVirtualAccount) {
+        debugPrint(
+            "ℹ️ User has virtual account but no virtual card. Showing create card option.");
       }
     }
   }

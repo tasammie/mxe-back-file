@@ -190,28 +190,7 @@ class _SendFundsPageState extends State<SendFundsPage> {
                         },
                       ),
 
-                      // ValueListenableBuilder(
-                      //   valueListenable: fundType,
-                      //   builder: (context, type, _) {
-                      //     num transactionFee = model.numAmount * 0.02;
-                      //     num totalAmountToPay =
-                      //         model.numAmount + transactionFee;
-                      //     num amountToReceive = model.numAmount;
-
-                      //     return Column(
-                      //       children: [
-                      //         _transactionDetailRow(
-                      //             "Transaction Fees (2%)", transactionFee),
-                      //         _transactionDetailRow(
-                      //             "Amount you will Pay", totalAmountToPay),
-                      //         _transactionDetailRow(
-                      //             "Amount you will Receive", amountToReceive),
-                      //         _transactionDetailRow("Payment Method",
-                      //             type.title ?? "Not Selected"),
-                      //       ],
-                      //     );
-                      //   },
-                      // ),
+                    
                     ),
                     36.sbH,
                     UiButton(
@@ -275,65 +254,3 @@ class _SendFundsPageState extends State<SendFundsPage> {
 
 
     
-                      
-
-
-
-  //  onTap: () {
-  //                               FocusManager.instance.primaryFocus?.unfocus();
-  //                               // This prevents the tap from causing issues with the text field
-  //                               _amountFocusNode.unfocus();
-  //                               // Then show your bottom sheet
-  //                               showSelectTransferCurrencyBottomSheet(context,
-  //                                   onTap: (v) => model.currency.value = v,
-  //                                   old: model.currency.value);
-  //                             },
-
-
-    // InputField(
-                          //   controller: model.amountController,
-                          //   hintText: "Amount",
-                          //   prefixWidget: GestureDetector(
-                          //     behavior: HitTestBehavior.opaque,
-                          //     onTap: () {
-                          //       FocusManager.instance.primaryFocus?.unfocus();
-                          //       showSelectTransferCurrencyBottomSheet(
-                          //         context,
-                          //         onTap: (v) => model.currency.value = v,
-                          //         old: model.currency.value,
-                          //       );
-                          //     },
-                          //     child: ValueListenableBuilder(
-                          //       valueListenable: model.currency,
-                          //       builder: (context, c, _) => Padding(
-                          //         padding:
-                          //             const EdgeInsets.only(left: 16, right: 5),
-                          //         child: Row(
-                          //           mainAxisSize: MainAxisSize.min,
-                          //           children: [
-                          //             ClipRRect(
-                          //               borderRadius: BorderRadius.circular(8),
-                          //               child: SvgPicture.asset(
-                          //                 c.icon.toString().svg,
-                          //                 width: 16,
-                          //                 height: 20,
-                          //                 fit: BoxFit.fitWidth,
-                          //               ),
-                          //             ),
-                          //             const SizedBox(width: 5),
-                          //             Text(c.name.toUpperCase()),
-                          //             const SizedBox(width: 5),
-                          //             const Icon(
-                          //                 Icons.keyboard_arrow_down_rounded),
-                          //           ],
-                          //         ),
-                          //       ),
-                          //     ),
-                          //   ),
-                          //   keyboardType: TextInputType.number,
-                          //   inputFormatters: [
-                          //     FilteringTextInputFormatter.digitsOnly
-                          //   ],
-                          //   onChanged: (v) => model.setAmount(v),
-                          // ),
-

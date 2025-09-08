@@ -19,7 +19,6 @@ import 'package:oktoast/oktoast.dart';
 import 'firebase_options.dart';
 import 'constant/palette.dart';
 
-// ✅ Import notification channel
 import 'package:mxe_mobile/core/services/firebase-service.dart' show channel;
 
 String isFirstLaunch = '';
@@ -29,68 +28,49 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   debugPrint("🕐 Main function started: ${DateTime.now()}");
 
-  // ✅ ONLY essential operations that are required for app to start
   try {
     await dotenv.load(fileName: ".env").timeout(const Duration(seconds: 5));
-    debugPrint("✅ Environment variables loaded");
   } catch (e) {
-    debugPrint("❌ Failed to load environment variables: $e");
     // Continue without env vars - app should still work
   }
 
-  // ✅ Lightweight UI setup
   SystemChrome.setSystemUIOverlayStyle(const SystemUiOverlayStyle(
     statusBarColor: Colors.transparent,
     statusBarIconBrightness: Brightness.dark,
   ));
 
-  // ✅ Start the app immediately - don't wait for heavy operations
   runApp(ProviderScope(child: MyApp()));
 
-  // ✅ ALL heavy operations moved to background after app starts
   _initializeHeavyOperations();
 }
 
-// ✅ Move all heavy operations to background
 void _initializeHeavyOperations() {
-  // Use microtasks for truly non-blocking initialization
   Future.microtask(() async {
     debugPrint("🔧 Starting background initialization...");
 
     try {
-      // ✅ 1. Essential dependency injection (lightweight)
       dependenciesInjectorSetup();
-      debugPrint("✅ Dependency injection completed");
 
-      // ✅ 2. Initialize Firebase ONLY ONCE with timeout
       try {
         if (Firebase.apps.isEmpty) {
           await Firebase.initializeApp(
             options: DefaultFirebaseOptions.currentPlatform,
           ).timeout(const Duration(seconds: 15));
-          debugPrint("✅ Firebase initialized in background");
         } else {
-          debugPrint("ℹ️ Firebase already initialized, skipping");
         }
       } catch (e) {
         if (e.toString().contains("duplicate-app")) {
-          debugPrint(
-              "ℹ️ Firebase duplicate app error - app already initialized");
+        
         } else {
-          debugPrint("❌ Firebase initialization failed: $e");
         }
-        // Continue with other services even if Firebase fails
       }
 
-      // ✅ 3. Orientation lock (can be done after app starts)
       await SystemChrome.setPreferredOrientations([
         DeviceOrientation.portraitUp,
         DeviceOrientation.portraitDown,
       ]).timeout(const Duration(seconds: 2));
 
-      // ✅ 4. Notification setup with timeout
       await _setupNotifications();
-      debugPrint("✅ Background initialization completed");
     } catch (e, stack) {
       debugPrint("❌ Background initialization failed: $e\n$stack");
       // Don't crash the app - these are non-critical
@@ -100,9 +80,7 @@ void _initializeHeavyOperations() {
 
 Future<void> _setupNotifications() async {
   try {
-    debugPrint("🔔 Setting up notifications...");
 
-    // ✅ Add timeout to prevent hanging
     await Future.wait<void>([
       // Create notification channel with better error handling
       _createNotificationChannel(),
@@ -119,7 +97,6 @@ Future<void> _setupNotifications() async {
       ),
     ]).timeout(const Duration(seconds: 8));
 
-    debugPrint("✅ Local notifications initialized");
   } catch (e, stack) {
     debugPrint("❌ Notification setup failed: $e\n$stack");
     // Don't crash the app - notifications are non-critical
@@ -134,7 +111,6 @@ Future<void> _createNotificationChannel() async {
 
     if (androidPlugin != null) {
       await androidPlugin.createNotificationChannel(channel);
-      debugPrint("✅ Notification channel created: ${channel.id}");
     } else {
       debugPrint("⚠️ Android notification plugin not available");
     }

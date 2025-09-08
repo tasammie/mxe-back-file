@@ -102,48 +102,7 @@ class _NumberInputState extends State<NumberInput> {
       child: Column(
         mainAxisSize: MainAxisSize.max,
         children: [
-          // Row(
-          //   mainAxisAlignment: MainAxisAlignment.center,
-          //   children: [
-          //     // for (int i = 1; i <= 4; i++)
-          //     Container(
-          //       height: pin.isNotEmpty ? hasInputSize : noInputSize,
-          //       width: pin.isNotEmpty ? hasInputSize : noInputSize,
-          //       margin: const EdgeInsets.symmetric(horizontal: 20),
-          //       decoration: BoxDecoration(
-          //           color: pin.isNotEmpty
-          //               ? hasInputColor
-          //               : const Color(0xFFD9D9D9)),
-          //     ),
-          //     Container(
-          //       height: pin.length >= 2 ? hasInputSize : noInputSize,
-          //       width: pin.length >= 2 ? hasInputSize : noInputSize,
-          //       margin: const EdgeInsets.symmetric(horizontal: 20),
-          //       decoration: BoxDecoration(
-          //           color: pin.length >= 2
-          //               ? hasInputColor
-          //               : const Color(0xFFD9D9D9)),
-          //     ),
-          //     Container(
-          //       height: pin.length >= 3 ? hasInputSize : noInputSize,
-          //       width: pin.length >= 3 ? hasInputSize : noInputSize,
-          //       margin: const EdgeInsets.symmetric(horizontal: 20),
-          //       decoration: BoxDecoration(
-          //           color: pin.length >= 3
-          //               ? hasInputColor
-          //               : const Color(0xFFD9D9D9)),
-          //     ),
-          //     Container(
-          //       height: pin.length >= 4 ? hasInputSize : noInputSize,
-          //       width: pin.length >= 4 ? hasInputSize : noInputSize,
-          //       margin: const EdgeInsets.symmetric(horizontal: 20),
-          //       decoration: BoxDecoration(
-          //           color: pin.length >= 4
-          //               ? hasInputColor
-          //               : const Color(0xFFD9D9D9)),
-          //     )
-          //   ],
-          // ),
+      
           // 30.0.sbH,
           Padding(
             padding: EdgeInsets.symmetric(vertical: rowPadding),

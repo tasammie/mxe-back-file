@@ -34,13 +34,10 @@ import 'package:mxe_mobile/ui/cards/widgets/transactionDetails.dart';
 import 'package:mxe_mobile/ui/cards/withdraw.ui.dart';
 import 'package:mxe_mobile/ui/crypto/home/backup/backup.ui.dart';
 import 'package:mxe_mobile/ui/crypto/home/bottom_nav_page.dart';
-import 'package:mxe_mobile/ui/crypto/home/manage-wallet.dart';
-import 'package:mxe_mobile/ui/crypto/home/wallet/view-wallet.dart';
 import 'package:mxe_mobile/ui/crypto/home/wallet/wallet.ui.dart';
 import 'package:mxe_mobile/ui/crypto/home/wallet/widgets/savedAccount_screen.dart';
 import 'package:mxe_mobile/ui/crypto/home/wallet/widgets/swap_confirmation_screen.dart';
 import 'package:mxe_mobile/ui/crypto/home/wallet/widgets/transaction_status_screen.dart';
-import 'package:mxe_mobile/ui/crypto/intro/crypto-onboarding.dart';
 import 'package:mxe_mobile/ui/crypto/notifications/crypto-notifications.io.dart';
 import 'package:mxe_mobile/ui/crypto/recieve/receive-asset.ui.dart';
 import 'package:mxe_mobile/ui/crypto/trade/currency/currency-view-page.dart';
@@ -230,13 +227,10 @@ class Routers {
         return MaterialPageRoute(
             builder: (_) => const FaceVerificationScreen(),
             settings: RouteSettings(arguments: args));
-      // case Routes.bvnVerificationSuccessPageRoute:
-      //   return MaterialPageRoute(
-      //       builder: (_) => const BvnVerificationSuccess());
+    
       case Routes.fundAccountSuccessPageRoute:
         return MaterialPageRoute(builder: (_) => const FundPaymentSuccess());
-      // case Routes.fundAccountTransactionsDetailsPageRoute:
-      //   return MaterialPageRoute(builder: (_) => const TransactionDetails());
+ 
       case Routes.fundAccountTransactionsDetailsPageRoute:
         final transaction = settings.arguments as TransactionModel;
         return MaterialPageRoute(
@@ -248,8 +242,6 @@ class Routers {
         return MaterialPageRoute(
             builder: (_) => FundWithCryptoPage(ngnAmount: ngnAmount));
 
-      // case Routes.fundWithCryptoPageRoute:
-      //   return MaterialPageRoute(builder: (_) => const FundWithCryptoPage());
 
       case Routes.billsPageRoute:
         return MaterialPageRoute(builder: (_) => const BillsPage());
@@ -274,10 +266,7 @@ class Routers {
       case Routes.reviewCablePageRoute:
         return MaterialPageRoute(builder: (_) => const ReviewCablePage());
 
-      // case Routes.bettingPageRoute:
-      //   return MaterialPageRoute(builder: (_) => const PayBettingPage());
-      // case Routes.reviewBettingPageRoute:
-      //   return MaterialPageRoute(builder: (_) => const ReviewBettingPage());
+    
       case Routes.createCardPageRoute:
         return MaterialPageRoute(builder: (_) => const CreateCardPage());
       case Routes.fundVirtualCardPageRoute:
@@ -333,10 +322,7 @@ class Routers {
       case Routes.schedulePaymentListPageRoute:
         return MaterialPageRoute(
             builder: (_) => const SchedulePaymentListPage());
-      // case Routes.editSchedulePaymentRoute:
-      //   return MaterialPageRoute(
-      //       builder: (_) => const EditSchedulePaymentPage());
-      //  CORRECT - Updated route:
+    
       case Routes.editSchedulePaymentRoute:
         return MaterialPageRoute(
           builder: (context) => const EditSchedulePaymentPage(),
@@ -346,7 +332,7 @@ class Routers {
         return MaterialPageRoute(
             builder: (_) => HelpPage(
                   title: "Help & Support",
-                  // subTitle: "How can we help you?",
+               
                 ));
       case Routes.saveInUsdPageRoute:
         return MaterialPageRoute(builder: (_) => const SaveInUsdPage());
@@ -357,22 +343,16 @@ class Routers {
       case Routes.transferBeneficiariesPageRoute:
         return MaterialPageRoute(builder: (_) => const TransferBeneficiaries());
 
-      // case Routes.contactLists:
-      //   return MaterialPageRoute(builder: (_) => const ContactListPage());
+     
       case Routes.saveInUsdConfirmationPageRoute:
         Map<String, dynamic> v = args as Map<String, dynamic>;
         return MaterialPageRoute(
             builder: (_) => SaveInUsdConfirmationPage(map: v));
 
-      ///Crypto Routes
-      // case Routes.cryptoOnboarding:
-      //   return MaterialPageRoute(builder: (_) => const CryptoOnboarding());
-      // case Routes.cryptoHome:
-      //   return MaterialPageRoute(builder: (_) => const CryptoBottomNavPage());
+     
       case Routes.cryptoHome:
         return MaterialPageRoute(builder: (_) => const CryptoBottomNavPage());
-      // case Routes.viewCryptoWalletsPage:
-      //   return MaterialPageRoute(builder: (_) => const ViewCryptoWallet());
+     
       case Routes.cryptoWalletPage:
         return MaterialPageRoute(builder: (_) => const CryptoWalletPage());
       case Routes.cryptoNotificationsPageRoute:
@@ -413,12 +393,7 @@ class Routers {
             formattedExchangeRate: args?['formattedExchangeRate'],
           ),
         );
-      // case Routes.cryptoNavDrawerRoute:
-      //   return transitionBuilder(
-      //       child: const CryptoNavDrawerMenu(), begin: const Offset(-1, 0.0));
-      // case Routes.manageCryptoWallet:
-      //   return transitionBuilder(
-      //       child: const ManageCryptoWallet(), begin: const Offset(0.5, 0));
+   
       case Routes.backUpCryptoWallet:
         return transitionBuilder(
             child: const CryptoWalletBackupPage(), begin: const Offset(0.5, 0));
@@ -427,19 +402,13 @@ class Routers {
         Map<String, dynamic> asset = args as Map<String, dynamic>;
         return transitionBuilder(
           child: ViewCurrencyPage(
-              asset: asset), // Pass the asset data to ViewCurrencyPage
-          begin: const Offset(0.5, 0), // Custom transition offset
+              asset: asset), 
+          begin: const Offset(0.5, 0), 
         );
-// new
-      // case Routes.chooseAsset:
-      //   return MaterialPageRoute(builder: (_) => const ChooseAssetScreen());
-      // case Routes.swapWithdraw:
-      //   return MaterialPageRoute(builder: (_) => const SwapWithdrawScreen());
       case Routes.swapConfirmation:
         return MaterialPageRoute(
             builder: (_) => const SwapConfirmationScreen());
-      // case Routes.qrConfirmation:
-      //   return MaterialPageRoute(builder: (_) => const QrConfirmationScreen());
+   
       case Routes.transactionStatus:
         return MaterialPageRoute(
             builder: (_) => const TransactionStatusScreen());
@@ -450,23 +419,11 @@ class Routers {
             bankDetails: settings.arguments as Map<String, dynamic>,
           ),
         );
-      // case Routes.currencyViewPageRoute:
-      //   TAsset v = args as TAsset;
-      //   return transitionBuilder(
-      //       child: ViewCurrencyPage(asset: v), begin: const Offset(0.5, 0));
-      // case Routes.aboutCurrencyPage:
-      //   TAsset v = args as TAsset;
-      //   return transitionBuilder(
-      //       child: AboutCurrencyPage(asset: v), begin: const Offset(0.5, 0));
-      // case Routes.giftCardDetailsPage:
-      //   return transitionBuilder(
-      //       child: const GiftCardDetailsPage(), begin: const Offset(0.5, 0));
+    
       case Routes.addAccountPageRoute:
         return transitionBuilder(
             child: const AddAccountPage(), begin: const Offset(0.5, 0));
-      // case Routes.giftCardSuccessPage:
-      //   return transitionBuilder(
-      //       child: const GiftSuccessPage(), begin: const Offset(0.5, 0));
+   
       case Routes.receiveAssetsPage:
         return transitionBuilder(
             child: const ReceiveAssetPage(), begin: const Offset(0.5, 0));

@@ -25,9 +25,7 @@ class AuthenticationApiService {
     try {
       Response response = await connect()
           .post(ApiRoutes.registerPhoneNumber, data: {'phoneNumber': phoneNo});
-      // debugPrint("📨 registerPhoneNumber response: ${response.data}");
-      // await storeToken(response);
-      // authenticationRepository.saveIdAndToken(resModelFromJson(response.data).data as Map<String, dynamic>);
+   
        final parser = ResModelParser(response.data);
        final res = await parser.parseInBackground();
     if (res.isSuccess && res.data is Map<String, dynamic>) {
@@ -265,27 +263,6 @@ class AuthenticationApiService {
     }
   }
 
-// Future signup(SignUpRequest request) async {
-//     try {
-//       Response response =
-//           await connect().post(ApiRoutes.signUpRoute, data: request.toMap());
-
-//       if (response.statusCode == 200 || response.statusCode == 201) {
-//         await storeToken(response);
-//       }
-//       print(response.data);
-
-//       final parser = ResModelParser(response.data);
-//       return await parser.parseInBackground();
-//       // return resModelFromJson(response.data);
-//     } on DioError catch (e) {
-//       return resModelFromJson(
-//         e.response?.data ?? getErrorFromDio(e),
-//       );
-//     } catch (e) {
-//       return ResModel(message: e.toString(), statusCode: 400);
-//     }
-//   }
 
   ///request for otp to be sent to users email
   Future requestEmailOTP({String? email}) async {
@@ -326,44 +303,6 @@ class AuthenticationApiService {
     }
   }
 
-  // Future<void> storeToken(Response response) async {
-  //   ResModel res = resModelFromJson(response.data);
-  //   if (res.success == false) {
-  //     debugPrint("❌ Login/Signup failed, skipping token storage.");
-  //     return;
-  //   }
-
-  //   String? refreshTokenValue = res.refreshToken;
-  //   Map<String, dynamic> dataMap = res.data is Map<String, dynamic>
-  //       ? res.data as Map<String, dynamic>
-  //       : {};
-
-  //   String? tokenValue =
-  //       dataMap['token']; // CHANGED: Get from dataMap instead of res.token
-
-  //   debugPrint("📦 DataMap contents: $dataMap");
-
-  //   if (tokenValue != null) {
-  //     debugPrint("✅ Saving Token via AuthRepo: $tokenValue");
-  //     await authenticationRepository.saveIdAndToken({
-  //       ...dataMap,
-  //       'token': tokenValue,
-  //     });
-  //   } else {
-  //     debugPrint("⚠️ Token missing in response.");
-
-  //     // FOR SIGNUP FLOW: Store userid even without token
-  //     if (dataMap.containsKey('userid')) {
-  //       debugPrint("💾 Storing userId for signup flow: ${dataMap['userid']}");
-  //       await storageService.storeItem(key: 'userID', value: dataMap['userid']);
-  //     }
-  //   }
-
-  //   if (refreshTokenValue != null) {
-  //     await storageService.storeItem(
-  //         key: refreshToken, value: refreshTokenValue);
-  //   }
-  // }
 
   Future requestForgotPasswordOTP({String? phone}) async {
     debugPrint("requestForgotPasswordOTP");
